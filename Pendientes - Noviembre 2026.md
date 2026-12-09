@@ -8,7 +8,7 @@ tags: [panel, pendientes, noviembre]
 > Abierto con Pilita el **11/11** con **lo que seguía vivo** en [[Pendientes - Octubre 2026]], que hizo de panel hasta hoy y queda como
 > **histórico** (allí están las citas, el contexto y el porqué de cada punto; aquí va **una línea por punto** con la fecha de origen).
 > Marca `- [x]` lo que cierres. Relacionado: [[Panel de control]] · [[JSM - Mis tickets]] · último repaso de correo y agenda: [[11-11-2026]].
-> **Última revisión:** 2026-12-09 (daily tardío, tras el puente) → [[09-12-2026]] · *sigue haciendo de panel en diciembre hasta que abramos `Pendientes - Diciembre 2026`*
+> **Última revisión:** 2026-12-09 **12:19** (daily tardío, tras el puente, + repaso de mediodía) → [[09-12-2026]] · *sigue haciendo de panel en diciembre hasta que abramos `Pendientes - Diciembre 2026`*
 >
 > ⚠️ **No he cerrado nada al pasarlo.** Lo que tiene fecha ya vencida y huele a resuelto está abajo, en
 > **🗓️ Con fecha pasada — ¿lo cierro?**: dime cuáles y los tacho aquí y en octubre.
@@ -407,6 +407,9 @@ tags: [panel, pendientes, noviembre]
 - [ ] 🖨️ **Recoger en reprografía las 21 copias del examen final online de IR** (listas hoy 10:46)
 - [ ] 🧹 **Trello**: revocar el token de *SleighOps script* (acceso de escritura a todos tus tableros) cuando acabe Operación Trineo (lun 14)
 - [ ] 📅 **Jue 10**: Sigma anuncia *"otra sesión a las 12:00"* tras la consultoría; choca con la entrevista P1 de 12:00
+- [ ] 🔧 **Tangram · seguimiento semanal del 09/12**: se perdió por el atasco de las 11:00. Jesús March estaba invitado → **pedirle qué se trató**
+- [ ] 🐉 **Darwin**: Implemental mandó dos actualizaciones de la convocatoria el 09/12 (11:16 y 11:47) **sin texto, solo el `.ics`**, y el comité quedó en 11:00–11:30. Comprobar si movieron algo y cerrar **las instalaciones de la Facultad de Deporte**
+- [ ] 📅 **Declinar la reunión de Educación (Sociocomunitaria / carga a Laurea)**: sigue en *tentativa* en tu calendario aunque van tus compañeros de informática
 - ⚪ 🧾 **Sigma · carga 2027 en tablas `I_`**: pedido retrasarla a febrero; Cristina acepta (09/12) ✅
 - ⚪ 🤖 **IA en reconocimientos**: Carmen sube dos supuestos a la unidad compartida para Pau (09/12) → [[Reconocimientos]]
 - ⚪ 🦷 **Preclinistock**: Gloria agradece el informe de seguridad a Alejandro S. (04/12)
@@ -417,9 +420,9 @@ tags: [panel, pendientes, noviembre]
 ---
 ## 💡 Sugerencia de foco (Pilita · 09/12)
 
-> Miércoles 9, vuelta del puente, daily tardío. Mediodía con tres reuniones a la vez y clase online por la tarde. **Al `2026/20` le quedan tres días hábiles** y cierra el lunes 14, el mismo día de la 2.ª sesión de Operación Trineo.
+> Miércoles 9, vuelta del puente, daily tardío. **Revisado otra vez a las 12:19:** el atasco de las 11:00 ya pasó (Darwin acabó siendo de media hora) y te queda la tarde — entrevista 13:30, clase online 16:00, entrevista 17:30. **Al `2026/20` le quedan tres días hábiles** y cierra el lunes 14, el mismo día de la 2.ª sesión de Operación Trineo.
 
-1. **Hoy, a Darwin.** De las tres de las 11:00 es la única de decisión (comité con Implemental) y llegas con los deberes hechos: la tabla NIU ↔ IDUCAM ya la tienen. Tangram puede cubrirlo Jesús y a Adrián le llegas a las 12:00.
+1. **~~Hoy, a Darwin~~ → ya pasó: pídele a Jesús lo de Tangram.** El comité se quedó en media hora y encadenó con Adrián; la que se perdió fue el seguimiento semanal de Tangram. Es la única de las tres que no deja rastro escrito si nadie la cuenta.
 2. **Mete en el sprint el arreglo del huso horario de MyUCAM antes del viernes.** Lo prometiste por escrito el 03/12; si el lunes cierra el sprint sin esa tarea, se va a enero sin haber existido.
 3. **Contesta a Eloi o pásale el diagnóstico de Toñi a Sigma.** Tercera vez que preguntan; las migraciones son lo único de esta lista que bloquea a un proveedor.
 4. **Crea en el calendario la clase del lunes 14 (11:00–12:30).** Es la sesión larga de Operación Trineo y cae el mismo día del cierre de sprint: que no te la pise nada.
