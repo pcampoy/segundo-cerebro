@@ -410,7 +410,7 @@ tags: [panel, pendientes, noviembre]
 - [ ] 🔧 **Tangram · seguimiento semanal del 09/12**: se perdió por el atasco de las 11:00. Jesús March estaba invitado → **pedirle qué se trató**
 - [ ] 🐉 **Darwin**: Implemental mandó dos actualizaciones de la convocatoria el 09/12 (11:16 y 11:47) **sin texto, solo el `.ics`**, y el comité quedó en 11:00–11:30. Comprobar si movieron algo y cerrar **las instalaciones de la Facultad de Deporte**
 - [ ] 📅 **Declinar la reunión de Educación (Sociocomunitaria / carga a Laurea)**: sigue en *tentativa* en tu calendario aunque van tus compañeros de informática
-- ⚪ 🧾 **Sigma · carga 2027 en tablas `I_`**: pedido retrasarla a febrero; Cristina acepta (09/12) ✅
+- ⚪ 🧾 **Sigma · carga 2027 en tablas `I_`**: pedido retrasarla a febrero; Cristina acepta (09/12) ✅ → ⏭️ **queda confirmárselo en febrero**, apuntado en [[Pendientes - Febrero 2027]]. **Que no se pierda al abrir el panel de diciembre o enero**
 - ⚪ 🤖 **IA en reconocimientos**: Carmen sube dos supuestos a la unidad compartida para Pau (09/12) → [[Reconocimientos]]
 - ⚪ 🦷 **Preclinistock**: Gloria agradece el informe de seguridad a Alejandro S. (04/12)
 - ⚪ 📧 **Acrelia**: el contacto en *retorno* era un fallo de su sincronización (04/12); lo lleva Alejandro S.
