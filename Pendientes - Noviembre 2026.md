@@ -8,7 +8,7 @@ tags: [panel, pendientes, noviembre]
 > Abierto con Pilita el **11/11** con **lo que seguía vivo** en [[Pendientes - Octubre 2026]], que hizo de panel hasta hoy y queda como
 > **histórico** (allí están las citas, el contexto y el porqué de cada punto; aquí va **una línea por punto** con la fecha de origen).
 > Marca `- [x]` lo que cierres. Relacionado: [[Panel de control]] · [[JSM - Mis tickets]] · último repaso de correo y agenda: [[11-11-2026]].
-> **Última revisión:** 2026-12-09 **12:19** (daily tardío, tras el puente, + repaso de mediodía) → [[09-12-2026]] · *sigue haciendo de panel en diciembre hasta que abramos `Pendientes - Diciembre 2026`*
+> **Última revisión:** 2026-12-09 **12:57** (daily tardío + repaso de mediodía + lo que me cuenta Pilar: exámenes entregados, migraciones con Jesús, vistas de Álvaro) → [[09-12-2026]] · *sigue haciendo de panel en diciembre hasta que abramos `Pendientes - Diciembre 2026`*
 >
 > ⚠️ **No he cerrado nada al pasarlo.** Lo que tiene fecha ya vencida y huele a resuelto está abajo, en
 > **🗓️ Con fecha pasada — ¿lo cierro?**: dime cuáles y los tacho aquí y en octubre.
@@ -381,7 +381,7 @@ tags: [panel, pendientes, noviembre]
 - [ ] 🕐 **MyUCAM no aplica el huso horario** — una profesora de Enfermería (Eva) pregunta por una alumna que entregó tarde alegando que MyUCAM marcaba las 19:00 y Canvas las 18:00. **Confirmaste el fallo** (03/12, 11:14): *"Es un error nuestro que asumimos. Lo estamos corrigiendo"*. Falta la **tarea en Jira con proyecto, persona y sprint**; la decisión sobre la alumna la has dejado en Isaac (14:06)
 - [x] 🐉 **Piloto Darwin · pendiente tras la sesión del 02/12**: Implemental pide *"la tabla intermedia de conversión entre el código NIU docente y el IDUCAM del profesorado"*. Espacios y tiempos de traslado ya los entregó Planificación (03/12) → decidir quién saca la tabla *(la mandaste tú el 03/12 a las 18:16; Implemental la confirma el 04/12)*
 - [ ] 🎓 **Isaac · Magister**: pide el listado con el plan, semipresencial, **solo de las menciones no UCAM** (01/12). Sin respuesta
-- [ ] 🤖 **Reconocimientos · vista de precedentes**: Álvaro confirma *solo oficiales* y te pregunta algo más (03/12, 10:23). Le habías dicho que es una vista de MySQL (02/12) → [[Reconocimientos]]
+- [ ] 🟡 🤖 **Reconocimientos · vista de precedentes**: Álvaro confirma *solo oficiales* y te pregunta algo más (03/12, 10:23). Le habías dicho que es una vista de MySQL (02/12) → [[Reconocimientos]]. **09/12 12:57: Pilar se pone hoy con las vistas** → al acabarlas, contestar su pregunta en el mismo hilo
 - [ ] 🧩 **Licencias Atlassian · eres el contacto principal**: Sngular (02/12) dice que hay que añadir su buzón de licencias al ticket del cambio para autorizarlo → con Adrián
 - [ ] 🗺️ **PRADO · alumna que aparece como de la UMU** (Practicum de Educación, 03/12): parece error de la Consejería; piden que lo gestionéis → Juanma · 🧼 el correo trae nombre, NIA y DNI en claro
 - [ ] 📚 **Canvas · fin del soporte de CAS el 30/06/2027** (Instructure, 01/12): planificar el cambio de autenticación del campus virtual antes de las convocatorias de julio
@@ -400,11 +400,11 @@ tags: [panel, pendientes, noviembre]
 
 ## 🆕 Novedades del 03/12 (tarde) al 09/12 (del correo)
 
-- [ ] 🔁 **Eloi (Sigma)** pregunta el 04/12 *"cómo lleváis los preparativos de la nueva carga"*. Sin respuesta; es la tercera vez que Sigma tira del hilo → enlaza con 🔁 Migraciones
+- [ ] 🟡 🔁 **Eloi (Sigma)** pregunta el 04/12 *"cómo lleváis los preparativos de la nueva carga"*. Sin respuesta; es la tercera vez que Sigma tira del hilo → enlaza con 🔁 Migraciones. **09/12 12:57: Pilar está revisando las migraciones de expedientes con Jesús** → ya hay material para contestar antes de la consultoría del jueves 10
 - [ ] 🎓 **Alumno de 3º · Práctica 2**: la entrega de Canvas no admite `.zip` (04/12). Sin respuesta
 - [ ] 🩺 **Medicina · convocar reunión después de Navidad** — compromiso tuyo del 07/12; Prácticas Medicina espera indicaciones (09/12). En Zoom si la quieres transcribir → [[Prácticas externas - Medicina, Fisioterapia y FP]]
 - [ ] ⏱️ **Tempo**: dos planillas de Fran para aprobar (23–29/11 y 30/11–06/12) · 👤 **MENTOR**: notificaciones de Juanma y de Alex por validar (04/12)
-- [ ] 🖨️ **Recoger en reprografía las 21 copias del examen final online de IR** (listas hoy 10:46)
+- [x] 🖨️ ~~Recoger en reprografía las 21 copias del examen final online de IR~~ *(listas a las 10:46; **exámenes entregados al departamento**, me lo confirma Pilar el 09/12 a las 12:57)*
 - [ ] 🧹 **Trello**: revocar el token de *SleighOps script* (acceso de escritura a todos tus tableros) cuando acabe Operación Trineo (lun 14)
 - [ ] 📅 **Jue 10**: Sigma anuncia *"otra sesión a las 12:00"* tras la consultoría; choca con la entrevista P1 de 12:00
 - [ ] 🔧 **Tangram · seguimiento semanal del 09/12**: se perdió por el atasco de las 11:00. Jesús March estaba invitado → **pedirle qué se trató**
@@ -424,7 +424,7 @@ tags: [panel, pendientes, noviembre]
 
 1. **~~Hoy, a Darwin~~ → ya pasó: pídele a Jesús lo de Tangram.** El comité se quedó en media hora y encadenó con Adrián; la que se perdió fue el seguimiento semanal de Tangram. Es la única de las tres que no deja rastro escrito si nadie la cuenta.
 2. **Mete en el sprint el arreglo del huso horario de MyUCAM antes del viernes.** Lo prometiste por escrito el 03/12; si el lunes cierra el sprint sin esa tarea, se va a enero sin haber existido.
-3. **Contesta a Eloi o pásale el diagnóstico de Toñi a Sigma.** Tercera vez que preguntan; las migraciones son lo único de esta lista que bloquea a un proveedor.
+3. **Escríbele a Eloi hoy, antes de la consultoría de mañana a las 10:00.** El trabajo ya está en marcha (estás revisando los expedientes con Jesús), así que lo único que falta es contarlo. Si llegas a la consultoría sin haber contestado, será la cuarta vez que Sigma lo pregunte y la primera en la que ya tenías la respuesta.
 4. **Crea en el calendario la clase del lunes 14 (11:00–12:30).** Es la sesión larga de Operación Trineo y cae el mismo día del cierre de sprint: que no te la pise nada.
 5. **El alumno del `.zip` de la Práctica 2**: dos minutos en Canvas y quitas una reclamación futura.
 
