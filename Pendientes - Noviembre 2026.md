@@ -8,7 +8,7 @@ tags: [panel, pendientes, noviembre]
 > Abierto con Pilita el **11/11** con **lo que seguía vivo** en [[Pendientes - Octubre 2026]], que hizo de panel hasta hoy y queda como
 > **histórico** (allí están las citas, el contexto y el porqué de cada punto; aquí va **una línea por punto** con la fecha de origen).
 > Marca `- [x]` lo que cierres. Relacionado: [[Panel de control]] · [[JSM - Mis tickets]] · último repaso de correo y agenda: [[11-11-2026]].
-> **Última revisión:** 2026-11-25 → [[25-11-2026]]
+> **Última revisión:** 2026-12-09 (daily tardío, tras el puente) → [[09-12-2026]] · *sigue haciendo de panel en diciembre hasta que abramos `Pendientes - Diciembre 2026`*
 >
 > ⚠️ **No he cerrado nada al pasarlo.** Lo que tiene fecha ya vencida y huele a resuelto está abajo, en
 > **🗓️ Con fecha pasada — ¿lo cierro?**: dime cuáles y los tacho aquí y en octubre.
@@ -30,11 +30,16 @@ tags: [panel, pendientes, noviembre]
 | **mié 25** | **Tangram 11:00** · **Claustro de Informática 12:30–14:00** · 🎓 online 16:00 *(Medicina no se convocó para hoy)* |
 | **jue 26** | 🔐 **caduca el `BITBUCKET_TOKEN` de `iswteam/jav-widgets`** (aviso del 25/11 02:41: *"en 1 día"*) · agenda libre → *🩺 candidato para Medicina* |
 | **vie 27** | 🎓 clase 08:30–10:30 · 🦴 comisión de prácticas de **Fisioterapia** (quieren el vídeo de la selección de plazas) |
-| **lun 30** | `DT-311` Responsables — noviembre vence · cierre de imputación del mes · 🏁 fin del `2026/19` → `/inicio-sprint` |
-| **mar 1/12** | 🚋 **BONO CAMPUS deja de recargarse** · 🧩 **Sngular deja de gestionar licencias Atlassian mensuales** (pasar a anual o quedarse sin servicio) |
-| *vie 4/12* | *⚠️ Claustro TFG seguimiento 09:30–11:00 (Antonio Llanes) **pisa la clase de 08:30–10:30*** |
-| *lun 7 – mar 8/12* | *🗓️ puente de la Inmaculada — **no está en la nota de festivos**, confirmar* |
-| *jue 10/12* | *🔑 el host SSH nuevo de Bitbucket pasa a ser obligatorio* |
+| **lun 30** | `DT-311` Responsables — noviembre vence · cierre de imputación del mes · 🏁 fin del `2026/19` (18:00) → `/inicio-sprint` — **el `2026/20` no existe aún** |
+| **mar 1/12** | 🚋 **BONO CAMPUS deja de recargarse** · 🧩 **Sngular deja de gestionar licencias Atlassian mensuales** · 🦷 **Preclinistock en nuestra infraestructura** (se lo dijiste a Gloria el 30/11) · ⚠️ **09:00 RRHH (tentativa) + 09:30 SEGRE (Alicia) + 10:00 Responsables** a la vez |
+| mié 2/12 | 🐉 Darwin 12:30 (celebrada) · Tangram 11:00 · 🎓 online 16:00 · entrevistas P1 · 🦷 Preclinistock entregado a Gloria (16:38) |
+| jue 3/12 | DEMO Mis Notas y Mis Planillas 12:00 (seguías en tentativa) · entrevistas P1 mañana y tarde |
+| *vie 4/12* | *⚠️ Claustro TFG seguimiento 09:30–11:00 (Antonio Llanes) **pisa la clase de 08:30–10:30** · ⚠️ Sala TIC: Antonio Pino 12:30–14:00 solapa con tu reserva de entrevistas (11:00–13:30)* |
+| *lun 7 – mar 8/12* | *🗓️ **festivos** — ya en [[Festivos y no lectivos 26-27]] (02/12)* |
+| mié 9/12 | 🎓 Máster de Profesorado 10:45 → **van tus compañeros de informática** (Dolo, 04/12) · ⚠️ **Darwin Comité 11:00 + Tangram 11:00 + stack autoconsumo 11:30** a la vez · 🎓 online 16:00 · entrevistas P1 13:30 y 17:30 · 🧾 `312237`: sin correo de carga del lun 7, pero era festivo → no concluyente |
+| **jue 10/12** | 🔑 el host SSH nuevo de Bitbucket pasa a ser obligatorio · 🧾 **Consultoría Sigma 10:00–11:30** · ⚠️ Sigma anuncia *"otra sesión a las 12:00"* que choca con tu entrevista P1 de 12:00 |
+| **vie 11/12** | 🎓 clase 08:30 — **Operación Trineo (1.ª)** · entrevistas P1 11:00, 16:00, 16:30 |
+| **lun 14/12** | 🏁 **cierre del `2026/20`** → `/inicio-sprint` · Seguimiento Sprint 09:45 · 🎓 **Operación Trineo (2.ª)** — ⚠️ la clase del lunes no está en el calendario · 🧾 prueba real de `312237` |
 | *≈ 9–11/12* | *🎓 Máster de Profesorado: ofertas, inscripción y asignación **cerradas** (SOIL)* |
 | *lun 21/12* | *🎓 sale el fichero de alta en la SS del Máster de Profesorado · del **22 al 30/12** se asigna la última especialidad* |
 
@@ -159,6 +164,11 @@ tags: [panel, pendientes, noviembre]
 
 ## 🗂️ Mis tareas propias en Jira (fuera de JSM)
 
+> 09/12: **18 abiertas** (7 de service desk), las mismas que el 03/12. Vencidas: `ED-2099`, `ED-2109` (TESTING) y `TICAM-9660`. El `2026/20` cierra el **lun 14**.
+> 03/12: **18 abiertas** (7 de service desk), las mismas que el 02/12. Vencidas: `ED-2099`, `ED-2109` (TESTING) y `TICAM-9660`.
+> 02/12: 🏁 **cambio de sprint hecho** — `2026/19` cerrado, **`2026/20` activo del 01/12 al 14/12** con 56 claves movidas. Genéricas de diciembre creadas (`ED-2195`…`ED-2200` + `DT-313`) y las de noviembre (`ED-2090`…`ED-2095` + `DT-311`) FINALIZADAS.
+> 01/12: **18 abiertas** (7 de service desk), sin cambios. **`DT-311` vencida ayer.** El `2026/19` sigue activo (venció el 30/11 a las 18:00) y no hay `2026/20`.
+> 30/11: **18 abiertas** (7 de service desk), sin cambios desde el 20/11. **`DT-311` vence hoy.** El `2026/19` cierra hoy a las 18:00 y el `2026/20` no está creado.
 > 25/11: **18 abiertas** (7 de service desk), sin cambios desde el 20/11.
 > 24/11: **18 abiertas** (7 de service desk), sin cambios desde el 20/11.
 > 23/11: **18 abiertas** (7 de service desk), sin cambios desde el 20/11.
@@ -172,7 +182,8 @@ tags: [panel, pendientes, noviembre]
 - [ ] `ED-2118` Ver matrículas de seminarios y de escuela de idiomas de una usuaria *(13/11)* — **ya no está a tu nombre** (18/11); ¿cerrada o reasignada?
 - [ ] `CAN-372` Seminarios que duplican sites — **ya no está a tu nombre** (18/11); ¿cerrada o reasignada?
 - [ ] `RDC-107` Estrategia para la aplicación de base 44 de previos — vencida 06/11, en TESTING desde el 16/11 — **ya no figura entre tus abiertas** (19/11); ¿cerrada o reasignada?
-- [ ] `DT-311` Reunión con Responsables — noviembre (vence 30/11)
+- [x] `DT-311` Reunión con Responsables — noviembre *(FINALIZADA el 02/12 al clonar la tanda de diciembre)*
+- [ ] `DT-313` Reunión con Responsables — **diciembre** (vence 31/12) *(creada el 02/12)*
 - [ ] 🔐 `ED-2117` Migrar las apps de Kubernetes del servicio de seguridad antiguo al nuevo — **comentarlo al equipo** (Seguimiento Sprint del lun 16) *(creada el 12/11)*
 - [ ] Epics de Educación `GES-222`…`GES-225` y `GES-250` · `ED-1814` Estudio previo — Planificador de horarios y espacios
 - Service desk (`TICAM-15097` 🆕, `TICAM-13609`, `TICAM-11468`, `TICAM-9660`, `TICAM-8356`, `TICAM-5545`, `SUCAM-23923`) → [[JSM - Mis tickets]] (`/tickets`) · `TICAM-14680` ya no figura (19/11) · **`TICAM-15012` ya no figura (20/11)**: reasignada a **Fran** y aún en curso; la usuaria reclamó celeridad el 19/11 · `TICAM-13609`: el usuario confirmó acceso, se puede cerrar
@@ -279,7 +290,7 @@ tags: [panel, pendientes, noviembre]
 - [ ] 🧾 **RRHH**: falta de marcaje de **salida del jue 19/11** (aviso del 20/11) — junto a la del mar 17
 - [ ] ☕ **Sigma · aviso Java4Shell (`CVE-2026-114938`)** (19/11): Academic (JDK 8) no afectado; **JDK 21 a revisar**. Las imágenes base nuevas son
       Corretto 21/25 → comprobar versión dentro del punto ☕ CVE / Java
-- [ ] 🩺 **Medicina**: diste a Dolo **mar 24 desde las 12:00** o **mié 25 9:30–12:00** (19/11) — cuando conteste, **convocar en Zoom**
+- [x] 🩺 **Medicina**: diste a Dolo **mar 24 desde las 12:00** o **mié 25 9:30–12:00** (19/11) — cuando conteste, **convocar en Zoom** *(convocada por ti el 25/11 para el **vie 27, 11:30, presencial** en Informática; confirmada por todos el 26/11. Del correo, 30/11. Sin nota de cómo fue)*
       *(23/11: ya contestaron Dolo y Prácticas Medicina; te toca convocar. Ojo: el mié a las 11:00 tienes Tangram)*
 - ✅ **API de SMS**: documentación enviada a Luis Espiñeira (19/11)
 - ✅ **Certificados de doctores** (Títulos): permisos de Laurea, resuelto por Alicia (20/11) · 🧼 el correo traía documentos de identidad en claro
@@ -294,10 +305,10 @@ tags: [panel, pendientes, noviembre]
       tras tu aviso de INCIBE) → enlaza con ☕ CVE / Java. *24/11: **las tareas ya existen** — `GES-294` y `ED-2072` finalizadas; `IN-580`
       (Mis Planillas y Mis Notas, Jesús March) en curso; `ED-2145` y `ED-2163` por hacer (Fran). Queda abierto hasta que cierren, y falta localizar **Docentia***
 - [x] 🧾 **Albert (Sigma)** pregunta si ha mejorado la **degradación de acceso a BD** y si queda algo de tu reunión con Cristina Ríos (23/11) *(contestado por ti el 23/11 por la tarde, según tus enviados)*
-- [ ] 🧩 **Licencias Atlassian (Sngular)**: sin modalidad mensual **desde el 1/12**; Adrián pide reunión (23/11). Que caiga antes del 30
-- [ ] 🦷 **Stock del Preclínico Odontológico**: Miguel Ángel decide **incorporarlo a nuestra arquitectura** (23/11); Alejandro S. a ver los detalles → al sprint
+- [x] 🧩 **Licencias Atlassian (Sngular)**: sin modalidad mensual **desde el 1/12**; Adrián pide reunión (23/11). Que caiga antes del 30 *(decidido: mensual directo con Atlassian; Adrián a Sngular el 30/11. Del correo, 01/12)*
+- [x] 🦷 **Stock del Preclínico Odontológico**: Miguel Ángel decide **incorporarlo a nuestra arquitectura** (23/11); Alejandro S. a ver los detalles → al sprint *(hecho: `ED-2165` finalizada el 30/11 y app entregada el 02/12; del correo, 03/12)*
 - [ ] 📅 **Claustro TFG seguimiento, vie 4/12 09:30** — pisa la clase de los viernes; contestar
-- [ ] 🗓️ **Puente 7–8/12**: confirmar y añadirlo a [[Festivos y no lectivos 26-27]]
+- [x] 🗓️ **Puente 7–8/12**: confirmar y añadirlo a [[Festivos y no lectivos 26-27]] *(los dos días ya figuran como festivos en la nota, registrado el 02/12)*
 - [ ] ⏱️ **Tempo 16–22/11**: Fran, Jesús March y Alejandro Aix remiten planilla · MENTOR de Alejandro Aix · **tu** planilla esperando → `/imputa`
 - ⚪ 🩺 **Medicina**: Dolo informó al Decano y al coordinador (20/11); Prácticas Medicina puede toda la semana salvo el martes a primera hora → **convocar tú, en Zoom**
 - ⚪ 🛰️ **Academicship**: reunión hoy 23/11 a las 16:00 (convoca Tomás)
@@ -308,7 +319,8 @@ tags: [panel, pendientes, noviembre]
 
 - [ ] 🔑 **"Portal SIGMA - Recuperar contraseña"** (24/11, 08:53, `@sigmaaie.org`): ¿lo pediste tú? Si no, alguien ha lanzado un restablecimiento
       sobre tu usuario → no pulsar y avisar a Albert por otro canal
-- [ ] 🧾 **Soporte a Sigma: sin carga los lunes 16 y 23** — se lo dijiste a Albert (23/11) y él pide que vaya por soporte. Falta ponerlo
+- [x] 🧾 **Soporte a Sigma: sin carga los lunes 16 y 23** — se lo dijiste a Albert (23/11) y él pide que vaya por soporte. Falta ponerlo *(puesta: es la `312237`; Sigma instala la corrección la tarde del 30/11. Del correo, 30/11)*
+- [x] 🧾 **`312237` · comprobar el martes 1/12 que la carga del lunes ha corrido** *(sale del punto de arriba)* *(comprobado el 01/12: **no ha corrido**; sigue vivo en Novedades del 30/11 al 01/12)*
 - [ ] 📓 **Mis Notas** — reunión con Isaac, José Manuel y Jesús March el **mar 24, 11:30–12:30** (Sala de Dirección). Sin orden del día; pregunta por `IN-580`
 - [ ] 🛰️ **Academicship** y 📝 **Darwined** (las dos del 23/11): sin nota de cómo quedaron
 - ⚪ 📅 **Claustro TFG vie 4/12**: ya hay orden del día — declaración responsable de uso de IA y rúbricas por tipo de proyecto (Antonio, 23/11). Sigue pisando la clase y sin contestar
@@ -319,8 +331,8 @@ tags: [panel, pendientes, noviembre]
 ## 🆕 Novedades del 24/11 al 25/11 (del correo)
 
 - [ ] 🔐 **`BITBUCKET_TOKEN` de `iswteam/jav-widgets`: caduca en 1 día** (aviso del 25/11, 02:41) — que lo rote su dueño **hoy** → enlaza con 🚨 Seguridad (Docker Hub / token)
-- [ ] 🦴 **Fisioterapia (María, coordinadora de prácticas)** pide un **vídeo-tutorial** de cómo eligen plaza los alumnos en la app de Enfermería, para su
-      comisión del **vie 27** (24/11). Pregunta directa a ti → [[2026-09-09 - Automatización prácticas - Fisioterapia y Podología]]
+- [x] 🦴 **Fisioterapia (María, coordinadora de prácticas)** pide un **vídeo-tutorial** de cómo eligen plaza los alumnos en la app de Enfermería, para su
+      comisión del **vie 27** (24/11). Pregunta directa a ti → [[2026-09-09 - Automatización prácticas - Fisioterapia y Podología]] *(le mandaste el vídeo de Educación el 25/11 y le sirvió. Del correo, 30/11. La reunión siguiente, abajo en Novedades)*
 - [ ] 🎓 **SOIL · Máster de Profesorado** (Mª Dolores Saravia, 24/11): ofertas e inscripción **cerradas la semana después del puente**, fichero de la SS
       el **21/12**, última especialidad del **22 al 30/12**. Pregunta cómo se abre la app para esos alumnos → al `2026/20`, con persona (Juanma/Alex)
 - [ ] 🗂️ **Adrián · Revisión de Repositorios** (24/11): hoja rehecha con *Proyecto nuevo · Área · Acción* (áreas: Sistemas / Desarrollo / Web) → rellenar
@@ -334,13 +346,103 @@ tags: [panel, pendientes, noviembre]
 - ✅ **Auditoría Online (VEV)**: fechas de objetivos de IR online corregidas (24/11, 17:31)
 - ✅ **RRHH** acepta cuatro solicitudes tuyas de septiembre y octubre (24/11). Las de los marcajes del 17 y 19/11 siguen sin presentar
 
+## 🆕 Novedades del 25/11 al 30/11 (del correo)
+
+- [x] 🦷 **Preclinistock**: Gloria pregunta por el estado (30/11, 09:22); le contestas a las 13:12: *"Mañana espero que ya esté en nuestra infraestructura"* → **compromiso tuyo para el 1/12**; Alejandro S. lo lleva *(enlaza con 🦷 Stock del Preclínico, 23/11)* *(cumplido el 02/12: usuario de administradora creado para Gloria a las 16:38; del correo, 03/12)*
+- [ ] 🦴 **Fisioterapia · siguiente reunión**: María prefiere después del puente; le propones **mié 9 o jue 10/12** por la mañana (30/11). Sin respuesta todavía → si quieres acta, **Zoom convocado por ti**
+- [ ] 📝 **Medicina 27/11**: sin nota de la reunión → [[Prácticas externas - Medicina, Fisioterapia y FP]]
+- [x] 🧩 **Licencias Atlassian · alternativas** (Adrián, 25/11): Sngular solo anual · **Adaptavist** (mensual por confirmar + bolsa de 40 h/año) · **Atlassian directo** (mensual con tarjeta, ~3.500 €/mes). Decisión antes del **1/12** *(Adrián a Sngular, 30/11 21:07: "de momento, hasta que no definamos el volumen final de usuarios, vamos a gestionar las licencias de forma mensual" con Atlassian. Queda abierto lo del titular de la tarjeta, en 📥 del diario del 30/11)*
+- [ ] 🐳 **Harbor** (Juan Cano, 25/11): guía para pasar de Docker Hub a `harbor-kubernetes.ucam.edu` (runner propio, `HARBOR_USER`/`HARBOR_TOKEN` ya creadas). Reenviada a Pablo, Juanma y Alejandro S.; **les debes la configuración de cada repo por Zoom** → al `2026/20`
+- [x] 📅 **DEMO Mis Notas y Mis Planillas**, jue 3/12 12:00 (Almudena; Despacho de Calidad + Meet) — sin contestar; pisa dos entrevistas P1 *(la fecha ya pasó; seguías en tentativa y no sé si fuiste. Si hubo algo que apuntar, va a [[Lectura y corrección de planillas]])*
+- [ ] 🎓 **Máster de Profesorado · volcado de ofertas** (Elena Puerto a Dolo, 30/11, con el equipo de prácticas en copia) → `GES-225`, al `2026/20`
+- [ ] 🧾 **RRHH**: falta de marcaje de **salida** tuya (aviso del 28/11) — junto a las del 17 y 19/11
+- ⚪ 🧾 **SEGRE** (Sigma, 25/11): plantillas de adaptación resueltas; queda la `310470`; proponen **cerrar el proyecto** en la reunión del mar 1/12 a las 9:30 → **de Alicia** · nueva `312503` *liquidaciones de segregados de nuevo ingreso* (30/11, alias)
+- ⚪ ⏱️ **Tempo 23–29/11**: Jesús March y Alejandro Aix · 👤 **MENTOR**: notificación de Pablo (26/11)
+- ⚪ 📅 **RRHH · sincronización BBDD empleados** (mar 1/12 09:00–11:00, cesta de Navidad): estás en *tentativa*; está invitado Alejandro S.
+- ⚪ 🛡️ **Qualtrics** te pidió crear contraseña (27/11, ya caducado): si no lo pediste tú, avisa a quien lo administre
+- ✅ **Fisioterapia**: vídeo enviado (25/11) · ✅ **Medicina**: reunida el 27/11 · ✅ **Sigma `312237`** puesta
+
+## 🆕 Novedades del 30/11 (tarde) al 01/12 (del correo)
+
+- [ ] 🧾 **`312237` · tercer lunes sin carga**: nota en el portal hoy 09:18, *"Hoy tampoco tenemos carga"*. La corrección que Sigma instaló el 30/11 por la tarde no ha servido → Responsables / Albert *(sustituye a "comprobar el martes 1/12 que la carga del lunes ha corrido", que queda contestado: no ha corrido)*
+- [ ] 🧩 **Invitación a "un nuevo sitio de Jira"** (`ucam.atlassian.net`, de Adrián, 30/11): parece legítima y encaja con el paso a Atlassian directo, pero dice ser *"distinto del que ya utilizas"*. Confirmar con Adrián antes de aceptar
+- [x] 🗓️ **Puente**: el **mar 8/12 (Inmaculada) es festivo nacional**; el lun 7 sin confirmar. Apuntarlo en [[Festivos y no lectivos 26-27]] cuando lo confirmes *(confirmados los dos y apuntados el 02/12)*
+- [ ] ⏱️ **Tempo 23–29/11**: se suma **Alejandro S.** a Jesús March y Alejandro Aix
+- ⚪ 🎓 **Educación · PRADO** (Juanma, 30/11): fase nueva con otro código; ellos asignan desde la app y nosotros cambiamos el código de fase cuando PRADO abra. PRADO cierra hoy → `GES-225`
+- [x] 🐉 **Piloto Darwin**: Implemental pide una sesión esta semana para aclarar el análisis de fuentes (30/11); en tu agenda solo cabe el **mié 2, 12:00–13:30** *(celebrada el mié 2 a las 12:30; lo que queda abierto va en Novedades del 01/12 al 03/12)*
+- [ ] 📅 **Mié 9/12 por la mañana, pedido dos veces**: reunión del Máster de Profesorado (José Javier, 10:45) y tu oferta a Fisioterapia (mié 9 o jue 10)
+- ⚪ 🦷 **`ED-2165`** (preclinic, Alejandro S.) **FINALIZADA** el 30/11 → falta el aviso a Gloria
+- ⚪ 🧾 Sigma `312556` *Incidencia solicitud Ref. 294442* (nueva, alias) → enlaza con 📏 *Fecha fin de estudios*
+- ⚪ 📅 DEMO del jue 3 (actualizada hoy 06:30) y Claustro TFG del vie 4 (actualizado hoy 09:17): **siguen sin contestar**
+- ✅ **Licencias Atlassian**: decidido, mensual directo con Atlassian · ✅ **Fisioterapia**: el vídeo sirvió; propuesta de fecha enviada
+
+## 🆕 Novedades del 01/12 al 03/12 (del correo)
+
+- [ ] 🕐 **MyUCAM no aplica el huso horario** — una profesora de Enfermería (Eva) pregunta por una alumna que entregó tarde alegando que MyUCAM marcaba las 19:00 y Canvas las 18:00. **Confirmaste el fallo** (03/12, 11:14): *"Es un error nuestro que asumimos. Lo estamos corrigiendo"*. Falta la **tarea en Jira con proyecto, persona y sprint**; la decisión sobre la alumna la has dejado en Isaac (14:06)
+- [x] 🐉 **Piloto Darwin · pendiente tras la sesión del 02/12**: Implemental pide *"la tabla intermedia de conversión entre el código NIU docente y el IDUCAM del profesorado"*. Espacios y tiempos de traslado ya los entregó Planificación (03/12) → decidir quién saca la tabla *(la mandaste tú el 03/12 a las 18:16; Implemental la confirma el 04/12)*
+- [ ] 🎓 **Isaac · Magister**: pide el listado con el plan, semipresencial, **solo de las menciones no UCAM** (01/12). Sin respuesta
+- [ ] 🤖 **Reconocimientos · vista de precedentes**: Álvaro confirma *solo oficiales* y te pregunta algo más (03/12, 10:23). Le habías dicho que es una vista de MySQL (02/12) → [[Reconocimientos]]
+- [ ] 🧩 **Licencias Atlassian · eres el contacto principal**: Sngular (02/12) dice que hay que añadir su buzón de licencias al ticket del cambio para autorizarlo → con Adrián
+- [ ] 🗺️ **PRADO · alumna que aparece como de la UMU** (Practicum de Educación, 03/12): parece error de la Consejería; piden que lo gestionéis → Juanma · 🧼 el correo trae nombre, NIA y DNI en claro
+- [ ] 📚 **Canvas · fin del soporte de CAS el 30/06/2027** (Instructure, 01/12): planificar el cambio de autenticación del campus virtual antes de las convocatorias de julio
+- [ ] 🔐 **CVE en Harbor**: dos alertas **críticas** hoy (6 CVE nuevos + 1 imagen), una alta y varias medias desde el 01/12 → enlaza con ☕ CVE / Java
+- [x] 📅 **Mié 9, 10:45 · Máster de Profesorado**: confirmada por Dolo, Elena Cuevas y Ester Carrión; **no está en tu calendario** *(resuelto: Dolo escribió el 04/12 que van tus compañeros de informática en tu lugar; la invitación está en tu calendario, en tentativa)*
+- [ ] 📅 **Vie 4 · Sala TIC**: Antonio Pino la reserva de 12:30 a 14:00 (*Kubernetes*) y solapa con tu reserva de entrevistas (11:00–13:30)
+- ⚪ 🦷 **Preclinistock**: Alejandro S. manda hoy (15:43) la lista de fallos de seguridad corregidos a Gloria y Miguel Ángel
+- ⚪ 🧾 **`312237`**: Sigma la retoma (02/12) y vuelve a *Pendiente en entrada*. Con el puente, la siguiente comprobación es el **mié 9**
+- ⚪ 🤝 **Alicia** convoca reunión sobre *plantillas de adaptación y reconocimientos de créditos* tras verlo con Sigma (03/12); Josué y Carmen ya pueden
+- ⚪ 🩺 **Medicina**: Prácticas Medicina manda el Excel de plazas y se disculpa por faltar a la reunión del 27/11 (01/12) → [[Prácticas externas - Medicina, Fisioterapia y FP]]
+- ⚪ 🤖 **Reconocimientos con IA**: documentación de Odontología en la carpeta común (01/12); formación mixta a la Comisión de Odontología hoy a las 12:00 (Pau)
+- ⚪ 🐳 **Harbor**: guía actualizada por Juan Cano (02/12), credenciales como variables globales de Bitbucket · 🔑 **NAAF**: documentación de la API del multifactor (02/12)
+- ⚪ 👤 **RRHH**: marcajes modificados de Jesús March (seis días, del 02/10 al 01/12) y de Juanma (30/11) → ¿algo que validar en MENTOR?
+- ⚪ 🩺 **PradoJS · Enfermería**: Dolo informa de los periodos ventana de ampliación de matrícula (02/12), solo para conocimiento
+- ✅ **Preclinistock entregado** (02/12) · ✅ **Darwin** celebrada (02/12) · ✅ **Puente** apuntado en la nota de festivos
+
+## 🆕 Novedades del 03/12 (tarde) al 09/12 (del correo)
+
+- [ ] 🔁 **Eloi (Sigma)** pregunta el 04/12 *"cómo lleváis los preparativos de la nueva carga"*. Sin respuesta; es la tercera vez que Sigma tira del hilo → enlaza con 🔁 Migraciones
+- [ ] 🎓 **Alumno de 3º · Práctica 2**: la entrega de Canvas no admite `.zip` (04/12). Sin respuesta
+- [ ] 🩺 **Medicina · convocar reunión después de Navidad** — compromiso tuyo del 07/12; Prácticas Medicina espera indicaciones (09/12). En Zoom si la quieres transcribir → [[Prácticas externas - Medicina, Fisioterapia y FP]]
+- [ ] ⏱️ **Tempo**: dos planillas de Fran para aprobar (23–29/11 y 30/11–06/12) · 👤 **MENTOR**: notificaciones de Juanma y de Alex por validar (04/12)
+- [ ] 🖨️ **Recoger en reprografía las 21 copias del examen final online de IR** (listas hoy 10:46)
+- [ ] 🧹 **Trello**: revocar el token de *SleighOps script* (acceso de escritura a todos tus tableros) cuando acabe Operación Trineo (lun 14)
+- [ ] 📅 **Jue 10**: Sigma anuncia *"otra sesión a las 12:00"* tras la consultoría; choca con la entrevista P1 de 12:00
+- ⚪ 🧾 **Sigma · carga 2027 en tablas `I_`**: pedido retrasarla a febrero; Cristina acepta (09/12) ✅
+- ⚪ 🤖 **IA en reconocimientos**: Carmen sube dos supuestos a la unidad compartida para Pau (09/12) → [[Reconocimientos]]
+- ⚪ 🦷 **Preclinistock**: Gloria agradece el informe de seguridad a Alejandro S. (04/12)
+- ⚪ 📧 **Acrelia**: el contacto en *retorno* era un fallo de su sincronización (04/12); lo lleva Alejandro S.
+- ⚪ 🔐 **Harbor**: alerta de **903 CVE nuevos** (alta) → ☕ CVE / Java
+- ✅ **Máster de Profesorado del 9**: van tus compañeros (Dolo, 04/12) · ✅ **examen final online** enviado a Luz (07/12) · ✅ **Medicina** aplazada a enero (07/12)
+
 ---
-## 💡 Sugerencia de foco (Pilita · 25/11)
+## 💡 Sugerencia de foco (Pilita · 09/12)
 
-> Miércoles: mañana libre hasta Tangram (11:00), luego Claustro hasta las 14:00 y clase online a las 16:00. El jueves sigue siendo el único día limpio.
+> Miércoles 9, vuelta del puente, daily tardío. Mediodía con tres reuniones a la vez y clase online por la tarde. **Al `2026/20` le quedan tres días hábiles** y cierra el lunes 14, el mismo día de la 2.ª sesión de Operación Trineo.
 
-1. **Antes de las 11:00, que alguien rote el `BITBUCKET_TOKEN`.** Caduca esta noche; es un mensaje de chat a Fran y evita un pipeline roto mañana.
-2. **Convoca Medicina, en Zoom, para el jueves 26 o la primera semana del `2026/20`.** Dolo movió al Decano hace cinco días y lleva desde el 19 esperando fecha.
-3. **Contesta a María (Fisioterapia) hoy.** Su comisión es el viernes; si no hay vídeo, que Juanma o Alex graben un recorrido corto en PRE el jueves.
-4. **Dos líneas de Responsables de ayer** (regla de entrada, licencias, TIS `294442`, dueño del parcheo): sin acta no hay seguimiento, y llevas Tangram a las 11:00 con preguntas que dependen de eso.
-5. **Jueves: `/imputa`, Tempo y los marcajes del 17 y el 19**, más la tarea del **BONO CAMPUS** (4 días hábiles al 1/12) y `/cabina` (18 días hábiles sin refrescar).
+1. **Hoy, a Darwin.** De las tres de las 11:00 es la única de decisión (comité con Implemental) y llegas con los deberes hechos: la tabla NIU ↔ IDUCAM ya la tienen. Tangram puede cubrirlo Jesús y a Adrián le llegas a las 12:00.
+2. **Mete en el sprint el arreglo del huso horario de MyUCAM antes del viernes.** Lo prometiste por escrito el 03/12; si el lunes cierra el sprint sin esa tarea, se va a enero sin haber existido.
+3. **Contesta a Eloi o pásale el diagnóstico de Toñi a Sigma.** Tercera vez que preguntan; las migraciones son lo único de esta lista que bloquea a un proveedor.
+4. **Crea en el calendario la clase del lunes 14 (11:00–12:30).** Es la sesión larga de Operación Trineo y cae el mismo día del cierre de sprint: que no te la pise nada.
+5. **El alumno del `.zip` de la Práctica 2**: dos minutos en Canvas y quitas una reclamación futura.
+
+---
+## 💡 Sugerencia de foco anterior (Pilita · 03/12)
+
+> Jueves 3, por la tarde (daily tardío). Te quedan las entrevistas de 16:00, 16:30 y 17:30; mañana clase, choque con el Claustro y más entrevistas; luego, puente. **El sprint `2026/20` solo tiene 6 días hábiles.**
+
+1. **Contesta hoy a Antonio Llanes por el Claustro TFG de mañana.** Lleva desde el 23/11 sin respuesta y pisa tu clase; mañana a las 9:30 ya no hay margen.
+2. **Mete en el sprint el arreglo del huso horario de MyUCAM**, con proyecto, persona y sprint. Has dicho por escrito *"lo estamos corrigiendo"*: si otro alumno alega lo mismo, la tarea tiene que existir. Y de paso, las tres que siguen fuera: BONO CAMPUS, Máster de Profesorado y Harbor.
+3. **Decide quién saca la tabla NIU docente ↔ IDUCAM para Darwin.** Es lo único que bloquea a Implemental y es dato nuestro.
+4. **Isaac (Magister) y Álvaro (precedentes)** esperan respuesta tuya; son dos correos cortos.
+5. **Mete en el calendario la del Máster de Profesorado del mié 9 a las 10:45**, o avisa de que no vas.
+
+---
+## 💡 Sugerencia de foco más antigua (Pilita · 01/12)
+
+> Martes 1. Mañana pisada hasta las 11:30 (tres reuniones a la vez), huecos a las 11:30–12:30 y 13:00–16:00. El sprint venció ayer y el jueves y el viernes son de entrevistas P1 y clase.
+
+1. ✅ **`/inicio-sprint` en el hueco de 13:00–16:00.** El `2026/19` sigue activo un día después de vencer y el `2026/20` no existe: el equipo trabaja hoy sin sprint de verdad. Mete **Preclinistock, BONO CAMPUS, Máster de Profesorado y Harbor**. *(hecho el 02/12: `2026/19` cerrado y `2026/20` activo del 01/12 al 14/12 con 56 claves. **Preclinistock, BONO CAMPUS, Máster de Profesorado y Harbor siguen sin tarea en el sprint**: eso no lo ha metido el cambio de sprint)*
+2. **Preclinistock: hoy vence lo que le prometiste a Gloria.** Pregunta a Alejandro S. a primera hora; si no llega, avísala tú antes de que vuelva a escribir.
+3. **`312237` en Responsables.** Tres lunes sin carga y la corrección de ayer no ha funcionado: que salga de la reunión con alguien empujando a Sigma.
+4. **Antes del jueves, contesta la DEMO de Mis Notas y mueve las entrevistas de las 12:00 y 12:30.** Es la demo de nuestras apps ante Calidad. Y de paso, la del **Claustro TFG del viernes**, que pisa tu clase.
+5. **Confirma el puente** (el 8 es festivo seguro) para que el `2026/20` se planifique con la capacidad real.

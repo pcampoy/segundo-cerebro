@@ -2,7 +2,7 @@
 tipo: referencia
 curso: 2026-27
 tags: [referencia, calendario, docencia, equipo]
-actualizado: 2026-09-08
+actualizado: 2026-12-02
 ---
 # 📅 Festivos y días no lectivos — curso 26-27
 
@@ -38,8 +38,20 @@ actualizado: 2026-09-08
 |---|---|---|---|
 | 02/11/2026 | lunes | **Laborable** (no es festivo) | Todos los Santos cae en domingo y **no se traslada** *(confirmado por Pilar el 29/10)*. Hay clase de 11:00, Seguimiento Sprint y cierre del `2026/17` |
 
+## Diciembre 2026
+
+| Fecha | Día | Tipo | Detalle |
+|---|---|---|---|
+| **07/12/2026** | lunes | **Festivo — traslado del Día de la Constitución** | El 6 cae en domingo y la Región de Murcia **sí lo traslada al lunes 7** (calendario laboral regional, BORM de 17/07/2025). Sin actividad laboral: **sin clase presencial de 11:00 y sin Seguimiento Sprint - Dev** |
+| **08/12/2026** | martes | **Festivo nacional** | Inmaculada Concepción. Sin actividad laboral |
+| **25/12/2026** | viernes | **Festivo nacional** | Navidad. **Cae la clase presencial de los viernes 8:30–10:30** |
+| 24/12 y 31/12 | jue · jue | **Por confirmar** | No son festivos oficiales, pero conviene saber si la UCAM cierra. **Preguntarlo antes de planificar el sprint de finales de mes** |
+
 ## Consecuencias registradas
 
+- **Sprint `Desarrollo 2026/20` (01/12 → 14/12):** el **puente del 5 al 8** (sáb, dom, **lun 7 festivo** y **mar 8 festivo**)
+  se lleva **2 de los 10 días hábiles**: el sprint se planifica con **8 días**, no con 10. Los hábiles son
+  1, 2, 3, 4, 9, 10, 11 y 14. **Sin Seguimiento Sprint - Dev el lunes 7** *(registrado el 02/12, al arrancar el sprint)*.
 - **Sprint `Desarrollo 2026/14` (31/08 → 15/09):** cierra el **martes 15, que es festivo**, y el
   día anterior tampoco hay actividad. **El último día hábil del sprint es el viernes 11.**
   → El cierre hay que hacerlo el viernes 11 o dejarlo para el miércoles 16, ya dentro del

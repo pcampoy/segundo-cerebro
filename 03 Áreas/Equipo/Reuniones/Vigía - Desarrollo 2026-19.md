@@ -78,3 +78,29 @@ falla no es el volumen sino las acciones del [[2026-11-23 - Seguimiento Sprint -
 - Entra `GD-779` (Pablo, hoy). Sin tarea en Jira todavía: stock de Odontología y BONO CAMPUS (no buscado a fondo).
 
 **No mirado:** agenda (la del lunes ya cubría hasta el 30) y cabina (sigue la del 30/10).
+
+## 2026-11-27 — viernes, día hábil 9 de 10
+
+**Situación:** 138 tareas (6 genéricas): **76 cerradas de 132, un 58 %** (el miércoles, 70 de 120). Queda hoy + el **lunes 30, día de cierre**.
+Han entrado 18 tareas desde el miércoles, así que el porcentaje no sube: unas 56 abiertas van a pasar al `2026/20`.
+
+**🔴 Actúa ya**
+- **Spring Security 4.1.3: Mis Alumnos y Docentia siguen sin tarea (ha empeorado: era "hoy o mañana" del lunes 23).** Desde el 25/11 solo hay
+  tareas de seguridad de otras apps (`ED-2169`…`2171`, `ED-2166`); en el correo, nada nuevo sobre ninguna de las dos.
+  → Palanca: crearlas hoy, o como muy tarde en el `/inicio-sprint` del lunes 30, directamente en el `2026/20`.
+- **`RDCO-182`…`188`: sigue igual que el miércoles**, sin dueño (sexta nota, 42 días). La decisión cae en el cambio de sprint del lunes 30.
+
+**🟠 Vigila**
+- **Paco acumula vencidas mientras le entra trabajo nuevo:** `AS-598` y `AS-599` (25/11), `AS-600` (26/11) y `ED-2145` (hoy), y le han entrado
+  `AS-603` y `ED-2171`. Ha cerrado mucho (`AS-602`, `ED-2170`, `AS-594`), pero el lunes se llevará varias al siguiente sprint.
+- **Acciones del lunes 23 sin rastro en Jira:** la tarea de BONO CAMPUS (antes del 1/12), el stock de Odontología de Alejandro y lo viejo de Jesús.
+
+**⚪ Ruido**
+- ✅ `AS-594` (subida a PROD de Mi Calendario y Mis Asignaturas) **cerrada**. ✅ Alex sacó `RDC-105` de TESTING (25/11): acción del lunes hecha.
+- Alex: `ED-2144` en TESTING, vence hoy.
+- Juanma: igual, una sola tarea (`GES-233`) y nada cerrado desde el 23.
+- Alejandro: 5 tareas nuevas el 25/11 (`ED-2164`…`2168`); `IN-572` sigue en curso y vencida desde el 17/11.
+- Jesús: tres en TESTING desde el 20–26/11 (`IN-578`, `IN-583`, `ET-563`); `MIG-50`, `ED-2116`, `GESTDOC-11`, `ET-491` y los `GESTDOC-13`…`16`, igual.
+- Recordatorio del cierre: genéricas de **diciembre** en el `/inicio-sprint`.
+
+**No mirado:** agenda y cabina (igual que el miércoles).
