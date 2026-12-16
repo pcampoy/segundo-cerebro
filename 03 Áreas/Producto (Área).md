@@ -10,7 +10,25 @@ tags: [área, producto]
 - [[Inicio de curso 2026-27 (MOC)]]
 
 ## 🗺️ Roadmap / prioridades
-- 
+- **Q1 2027 (enero–marzo)** — *apuntado el 10/12/2026; fechas fijadas el 14/12/2026*
+  - [ ] **Descarga de documentos de Sigma** — planificada para el **31/03/2027**
+  - [ ] **Integración de las notas con Sigma** — planificada para el **31/03/2027**
+  - 📄 **Fuente de las dos fechas:** el documento que mandó **Blanca Gómez** (consultora de Sigma) —
+    *Informe de Consultoría UCAM – 10 de diciembre de 2026*, enviado el 09/12, y el **acta** de esa
+    reunión, que circuló el 14/12. *(No he abierto los adjuntos: la fecha la da Pilar.)*
+  - ❓ *Falta:* alcance, cliente interno, clave de Jira y responsable de cada uno; aún sin nota de proyecto.
+    ⚠️ Las dos caen **el mismo día** y en el mismo trimestre que el cierre de [[Cierre de Infucam]]
+    y el deadline de [[Remediación Protocolo]]: **cuatro fechas el 31/03/2027**.
+
+### 📅 Hitos de proyectos sin ficha
+> Los lee el **vigía de proyectos**. Mismo formato que en las fichas (ver la plantilla de proyecto),
+> con una columna más: el proyecto, tal como está escrito arriba. Cuando el proyecto tenga ficha,
+> sus hitos se mudan a ella.
+
+| Fecha | Proyecto | Hito | Tipo | Preparar | Estado |
+|---|---|---|---|---|---|
+| 31/03/2027 | Descarga de documentos de Sigma | Entrega planificada | entrega | 1 mes | pendiente |
+| 31/03/2027 | Integración de las notas con Sigma | Entrega planificada | entrega | 1 mes | pendiente |
 
 ## 📋 Requisitos y decisiones de producto
 - 

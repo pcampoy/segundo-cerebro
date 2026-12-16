@@ -92,6 +92,9 @@ _Sin datos de Jira._
 
 - Es **uno de los proyectos importantes** del equipo.
 - Va **en la DPO de Juan Manuel y de Alex (Alejandro Aix)** → [[Quién es quién (apodos e interlocutores)]].
+- Desde el **16/12/2026** se suma también **Paco** al proyecto: se ocupa de los **volcados a Laurea**.
+  ➜ Entra en su **DPO 2026** (16/12/2026: ya hizo los volcados de Fisioterapia y Terapia Ocupacional,
+  Enfermería y Educación) y hay que **incluirlo también en su DPO 2027**.
 - Amplía la gestión de prácticas a cuatro ámbitos más dentro del mismo sistema.
 
 ## 🗓️ Calendario — ojo, no es un proyecto de 2026
@@ -106,6 +109,13 @@ Precisado por Pilar el **08/10/2026**:
 
 > ⚠️ **Lo que cae en 2026 son las reuniones de requisitos, no el desarrollo.** Tenerlo presente al
 > redactar la DPO: si el objetivo se evalúa a 31/12, lo entregable de este año son los requisitos.
+
+## 📅 Hitos / fechas clave
+> Los lee el **vigía de proyectos** para avisarte solo (formato en la plantilla de proyecto).
+
+| Fecha | Hito | Tipo | Preparar | Estado |
+|---|---|---|---|---|
+| 14/01/2027 | Reunión con Fisioterapia y Medicina | reunión | 3 semanas | preparado |
 
 ## 🧩 Alcance
 
@@ -128,6 +138,7 @@ La gestión de prácticas externas ya está rodada en otros ámbitos, y esto es 
 - [ ] **Convocar la primera reunión con Medicina** para finales de diciembre de 2026.
 - [ ] Planificar las **reuniones de requisitos** de Fisioterapia/Podología y FP.
 - [ ] Redactar la **DPO de forma que lo evaluable en 2026 sean los requisitos**, no el desarrollo.
+- [ ] Al preparar la **DPO 2027**, meter este proyecto también en la de **Paco** (volcados a Laurea).
 - [ ] Reflejarlo en el **cronograma**, que hoy llega solo hasta diciembre
       → [[Cronograma de proyectos (hasta dic 2026)]]
 
@@ -136,6 +147,7 @@ La gestión de prácticas externas ya está rodada en otros ámbitos, y esto es 
 | Fecha | Qué |
 |---|---|
 | **08/10/2026** | Pilar lo fija como proyecto importante y objetivo de DPO de **Juan Manuel** y **Alex (Alejandro Aix)**. Precisa el calendario: requisitos en 2026, proyecto en 2027 |
+| **16/12/2026** | Se convoca la **reunión con Fisioterapia y Medicina** para el **14/01/2027** a las 9:30 en la Sala de trabajo TIC. **Paco** entra en el proyecto |
 
 ## 🔗 Enlaces
 

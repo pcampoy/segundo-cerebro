@@ -4,7 +4,7 @@ estado: en curso
 cliente: TIC
 prioridad: Alta
 inicio: 2026-08-31
-fin_previsto: 2027-12-31
+fin_previsto: 2027-03-31
 jira: [ED-1915, ED-1916]
 confluence: 
 palabras_clave: [Protocolo]
@@ -26,7 +26,8 @@ tags: [proyecto, seguridad, protocolo]
 
 > **Objetivo:** cerrar los cuatro hallazgos de la revisión de seguridad de Protocolo del 31/08/2026
 > (H-1 a H-4) y dejar el repositorio sin secretos versionados.
-> **Estado:** en curso · **Fin previsto:** por fijar (la renovación del certificado era en octubre)
+> **Estado:** en curso · **Deadline: 31/03/2027** *(fijado por Pilar el 14/12/2026; antes "por fijar", con el fin previsto puesto en 31/12/2027)*
+> ⚠️ *La renovación del certificado era en octubre de 2026 y sigue sin constar.*
 
 <!-- cabina:inicio estado -->
 > 🔴 **Rojo** — 111 días hábiles sin actividad (Jira, actas y correo).
@@ -93,6 +94,16 @@ las revisiones y campañas que no paran viven en el área.
 
 ## 📄 Notas del proyecto
 - [[Revisión de seguridad - Protocolo]] — hallazgos y acciones, **sin detalle explotable**
+
+## 📅 Hitos / fechas clave
+> Los lee el **vigía de proyectos** para avisarte solo (formato en la plantilla de proyecto).
+
+| Fecha | Hito | Tipo | Preparar | Estado |
+|---|---|---|---|---|
+| 31/03/2027 | Hallazgos H-1 a H-4 cerrados y repositorio sin secretos | deadline | 1 mes | pendiente |
+
+> ⚠️ La ficha está en 🔴 por **111 días hábiles sin actividad** (dato del 30/10/2026) y la última
+> actividad registrada es del **25/05/2026**. La fecha nueva es tuya; el trabajo sigue parado.
 
 ## ✅ Se cierra cuando…
 - [ ] H-1 · certificado TLS reemitido con claves nuevas y el anterior revocado

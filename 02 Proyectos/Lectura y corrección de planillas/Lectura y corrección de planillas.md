@@ -1,6 +1,6 @@
 ---
 tipo: proyecto
-estado: en curso
+estado: cerrado
 cliente: Ordenación Académica y docentes
 prioridad: Alta
 inicio: 2026-10-08
@@ -35,7 +35,8 @@ componente: "Mis Notas"
 
 > **Objetivo:** que las planillas de examen se lean y corrijan desde la aplicación, y que la nota
 > llegue al acta.
-> **Estado:** en curso · **Abierto en el vault el** 08/10/2026 *(el trabajo venía de antes)*
+> **Estado:** ✅ **terminado** · **Hito de cierre:** 31/10/2026 *(confirmado por Pilar el 14/12/2026)*
+> *Abierto en el vault el 08/10/2026; el trabajo venía de antes.*
 
 <!-- cabina:inicio estado -->
 > 🔴 **Rojo** — 2 bloqueos, 2 de más de 7 días hábiles.
@@ -146,10 +147,33 @@ Se contemplan **dos perfiles docentes distintos**:
 - [ ] **Secuenciar con Alfresco**: el repositorio nuevo tiene que estar antes de que la aplicación
       pueda leer las planillas → [[Alfresco - nuevo repositorio]].
 
+## 📅 Hitos / fechas clave
+> Los lee el **vigía de proyectos** para avisarte solo (formato en la plantilla de proyecto).
+
+| Fecha | Hito | Tipo | Preparar | Estado |
+|---|---|---|---|---|
+| 31/10/2026 | Lectura y corrección de planillas terminada | hito | | hecho |
+
+## ⚠️ Lo que queda sin cuadrar al cerrar la ficha (14/12/2026)
+
+**Esto no lo he resuelto yo: lo dejo a la vista para que lo cierres tú.**
+
+1. **La dependencia con Alfresco se queda del revés.** Arriba, desde el 08/10, está escrito que
+   *"las planillas que se van a corregir **tienen que estar almacenadas en el Alfresco nuevo**"* y
+   que **sin repositorio la aplicación no tiene de dónde leer**. Pero este proyecto queda
+   **terminado el 31/10/2026** y [[Alfresco - nuevo repositorio]] tiene su hito el **31/12/2026**,
+   dos meses más tarde. O la dependencia dejó de ser dura, o lo terminado es una parte y no todo.
+2. **Siguen abiertas las decisiones de roles** (quién corrige frente a quién vuelca el acta,
+   y la trazabilidad de quién puso cada nota). No las borro: si se decidieron, dime cómo y las
+   cierro; si no, un proyecto "terminado" con el modelo de permisos sin cerrar es un aviso.
+3. Los **dos bloqueos** de la tabla de arriba siguen con fecha 08/10 y sin resolver en la ficha.
+   Los recalculará `/cabina` en cuanto la pases.
+
 ## 📅 Cronología
 
 | Fecha | Qué |
 |---|---|
+| **14/12/2026** | **Pilar da el proyecto por terminado**, con hito el 31/10/2026 |
 | **08/10/2026** | Pilar habla con Jesús por la mañana sobre el enfoque. Antes había hablado con Almudena. Se reconsidera el modelo de roles por la docencia compartida. **Sin decisión tomada** |
 
 ## 🔗 Enlaces

@@ -4,7 +4,7 @@ estado: en curso
 cliente: Toda la Universidad
 prioridad: Alta
 inicio: 2026-10-08
-fin_previsto: 2027-06-01
+fin_previsto: 2026-12-31
 jira:
   - ALF
 confluence: Alfresco
@@ -34,7 +34,7 @@ componente: "servicios, migraciones"
 # 🎯 Alfresco · nuevo repositorio y migración de los antiguos
 
 > **Objetivo:** crear un **nuevo repositorio de Alfresco** y **migrar a él los Alfrescos antiguos**.
-> **Estado:** en curso · **Abierto en el vault el** 08/10/2026
+> **Estado:** en curso · **Hito: 31/12/2026** *(fijado por Pilar el 14/12/2026; antes el fin previsto era el 01/06/2027)* · **Abierto en el vault el** 08/10/2026
 
 <!-- cabina:inicio estado -->
 > 🔴 **Rojo** — 1 bloqueo, 1 de más de 7 días hábiles.
@@ -162,6 +162,18 @@ advirtió *"cuidado con el Alfresco, que no funciona"* y se aclaró que **se usa
 
 Esto **no estaba conectado** hasta hoy. Conviene que lo sepan los dos lados antes de comprometer
 fechas de apagado.
+
+## 📅 Hitos / fechas clave
+> Los lee el **vigía de proyectos** para avisarte solo (formato en la plantilla de proyecto).
+
+| Fecha | Hito | Tipo | Preparar | Estado |
+|---|---|---|---|---|
+| 31/12/2026 | Alfresco nuevo en marcha | deadline | 3 semanas | pendiente |
+
+> ⚠️ **La fecha se ha adelantado cinco meses** (del 01/06/2027 al 31/12/2026) sobre una ficha que
+> está en 🔴. Entre hoy y el 31/12 quedan **pocos días hábiles y los turnos de Navidad por medio**
+> *(turno A: 23/12 y 4–5/01; turno B: 28–30/12)*. Si la fecha es firme, hay que decir qué parte
+> entra; si lo que cierra el 31/12 es solo un trozo, conviene escribirlo aquí.
 
 ## ✅ Pendientes
 

@@ -1,6 +1,6 @@
 ---
 tipo: proyecto
-estado: en curso
+estado: parado
 cliente: Ordenación Académica, Secretaría y comisiones de reconocimiento
 prioridad: Media
 inicio: 
@@ -26,7 +26,9 @@ tags: [proyecto, reconocimientos]
 
 > **Objetivo:** mejoras de la app de Reconocimiento de créditos (previos y oficiales) que piden
 > Ordenación Académica, Secretaría y las comisiones, priorizadas porque no hay recursos a corto plazo.
-> **Estado:** en curso · **Fin previsto:** por fijar
+> **Estado:** ⏸️ **parado** *(14/12/2026)* — **el departamento de Pau Guardiola está haciendo el
+> proyecto de reconocimientos previos**, así que nuestras mejoras esperan. **Lo único vivo por
+> nuestra parte: crear unas vistas para su modelo de LLM.** · **Fin previsto:** por fijar
 
 <!-- cabina:inicio estado -->
 > 🔴 **Rojo** — 7 tareas quietas 7 días hábiles o más.
@@ -113,13 +115,29 @@ _Ninguna tarea está enlazada a una épica en Jira, así que no hay avance por �
 - Jira: `RDC` (créditos previos) y `RDCO` (créditos oficiales); p. ej. `RDC-102`
 - La documentación de la app está en el espacio *Reconocimientos* de Confluence (falta la URL aquí)
 
+## ⏸️ Por qué está parado (14/12/2026)
+
+El **departamento de Pau Guardiola está haciendo el proyecto de reconocimientos previos**, así que
+las mejoras de la app que pidieron Ordenación Académica, Secretaría y las comisiones **quedan a la
+espera**. No es abandono: es que el trabajo lo lleva otro ahora mismo.
+
+**Lo único vivo por nuestra parte:** crear unas **vistas para su modelo de LLM**, esta semana.
+
 ## 📅 Hitos / fechas clave
-- 19/10/2026: respuesta a Ordenación Académica enviada con la priorización
+> Los lee el **vigía de proyectos** para avisarte solo (formato en la plantilla de proyecto).
+
+| Fecha | Hito | Tipo | Preparar | Estado |
+|---|---|---|---|---|
+| sem. 14/12/2026 | Vistas para el modelo de LLM del equipo de Pau | entrega | 5 días | pendiente |
+| 19/10/2026 | Respuesta a Ordenación Académica con la priorización | hito | | hecho |
 
 ## ✅ Pendientes
+- [ ] 🔴 **Las vistas para el modelo de LLM de Pau — esta semana.** Falta concretar **qué vistas**
+      (qué datos necesita su modelo) y **quién las hace**. La base es MySQL `ypsilon84pro`, esquema
+      `reconocimiento`; ⚠️ en los **PREVIO** el origen **no** está en `soli_reco_oficial`
 - [ ] Fecha real para la parte de IA → [[Pendientes - Octubre 2026]]
 - [ ] Revisar el vídeo de la versión nueva de Reconocimientos previos
-- [ ] Fecha objetivo y prioridad del proyecto
+- [ ] Fecha objetivo y prioridad del proyecto — *sigue sin fijar; el proyecto está parado*
 
 ## 🔗 Enlaces
 - [[Cronograma de proyectos (hasta dic 2026)]]

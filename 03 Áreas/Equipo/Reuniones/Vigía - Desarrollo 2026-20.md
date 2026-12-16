@@ -62,3 +62,68 @@ Quedan **4 hábiles** tras hoy: 9, 10, 11 y 14 (cierre).
 - Tus `ED-2099` y `ED-2109`, vencidas, igual.
 
 **No mirado:** cabina (sin refrescar). No he leído el contenido de los correos del hilo, solo quién escribe. `EQUIPO.md` incompleto.
+
+## 2026-12-11 — viernes, día hábil 7 de 8 (penúltimo)
+
+**Situación:** 83 tareas (6 genéricas). **14 cerradas de 77, un 18 %** (el miércoles, 3 %): Jesús cierra 7 de Mis Notas/Planillas/Asignaturas
+(`IN-587`…`IN-593`) y `ET-568`; Paco cierra 5 (`ED-2162`, `ED-2201`…`ED-2203`, `AS-611`). Queda **solo el lunes 14** (Revisión de Sprint 09:15).
+
+**🔴 Actúa ya** — nada.
+
+**🟠 Vigila**
+- **Máster de Profesorado: baja de rojo.** Ya hay fechas: invitaciones de SOIL a *Carga masiva Ofertas Criminología Laurea* (**mié 16/12**, Paco y tú)
+  y *Carga Masiva Oferta Máster Profesorado* (**vie 08/01/2027**, Paco, tú y otra persona), y un correo de jjdiaz a Paco con fechas de volcado, inscripción
+  y asignación. Pero **sigue sin tarea en Jira**: ambas cargas caen en el `2026/21` y conviene que entren el lunes en el cambio de sprint.
+- **Cierre del lunes: ~63 abiertas** → decidir qué pasa al `2026/21` y qué al backlog, no en bloque (igual que el miércoles).
+- **Paco**: 10 en curso, con `AS-598`, `AS-603`, `AS-604`, `AS-605`, `AS-608`…`AS-610`, `AS-612` vencidas; `AS-607` pasa a TESTING. Le entran a mitad de
+  sprint `AS-614`, `AS-615` (hoy), `ED-2204`.
+- Sigue igual: `RDCO-182`…`188` sin dueño (cuatro **Urgentes**); compromisos sin tarea (Spring Security, BONO CAMPUS, huso horario de MyUCAM).
+  Harbor ya tiene una tarea cerrada (`ED-2203`, jav-misalumnos).
+
+**⚪ Ruido**
+- Jesús: los 7 cierres van todos el 10/12 tras días en TESTING; parece prueba terminada, no trabajo a oscuras. Siguen `MIG-50`, `ET-563`, `ED-2116` en TESTING.
+- Alejandro, Pablo y Juanma sin movimientos desde el 02/12. Alex sigue sin tareas en el sprint.
+- Tus `ED-2099` y `ED-2109`, igual.
+
+**No mirado:** cabina; el cuerpo de los correos de Máster (solo asuntos e invitaciones). `EQUIPO.md` incompleto.
+
+## 2026-12-11 13:30 — segunda pasada (tarea programada de las 12:00, con retraso)
+
+Tablero idéntico al de la pasada de esta mañana: 83 tareas, 14 cerradas (18 %), sin altas ni cambios de estado nuevos. **Sigue igual**: sin 🔴; los 🟠 de arriba sin cambios. No repito avisos.
+
+## 2026-12-14 — lunes, día de cierre (8 de 8)
+
+**Situación:** 99 tareas (6 genéricas). **34 cerradas de 93, un 37 %** (el viernes, 18 %). Entran 16 tareas desde el viernes, casi todas creadas y cerradas hoy.
+Cierre hoy 17:00; quedan **~59 abiertas** para repartir entre el `2026/21` y el backlog.
+
+**🔴 Actúa ya** — nada.
+
+**🟠 Vigila**
+- **Máster / cargas Laurea: sigue sin tarea en Jira, y la primera carga es el miércoles 16** (Criminología, Paco y tú). Solo hay `TICAM-16596`
+  (Paco, volcado Laurea de Fisioterapia, en curso, fuera del sprint) y la epic `GES-225`. → Palanca: **hoy, en el cambio de sprint**, abrir en el `2026/21`
+  las tareas de la carga de Criminología (16/12) y de Máster de Profesorado (08/01).
+- **Trabajo a oscuras, dicho una vez:** Pablo, sin movimientos desde el 02/12, cierra hoy 13 (10 de ellas creadas hoy: `GD-777`…`GD-788`, `DOC-357`…`DOC-359`);
+  Alejandro, igual, cierra hoy 5 (`IN-572`, `ED-2180`, `ED-2191`, `ED-2205`, `ED-2207`). No es riesgo de entrega, pero el tablero no reflejó su trabajo en todo el sprint.
+- **Reparto del cierre:** Paco con 9 en curso (7 `AS` vencidas), Jesús con `GESTDOC-13`/`15`/`16` en curso desde noviembre y 3 en TESTING (`MIG-50` desde el 23/09),
+  y `RDCO-182`…`188` sin dueño (cuatro Urgentes, ocho pasadas sin decidir). Decidir hoy, no mover en bloque.
+
+**⚪ Ruido**
+- Compromisos sin tarea (Spring Security, BONO CAMPUS, huso horario de MyUCAM): igual; van al `/inicio-sprint`.
+- Alex sigue sin tareas en el sprint; Juanma solo `GES-233` (por hacer desde septiembre). Tus `ED-2099`, `ED-2109`, igual.
+
+**No mirado:** cabina, agenda y correo (el hilo de Máster ya se siguió el viernes). Sin nota de Seguimiento de hoy todavía. `EQUIPO.md` incompleto.
+
+## 2026-12-16 — miércoles (pasada programada, fuera de sprint)
+
+**Situación:** el `2026/20` sigue **activo** en el tablero 3 (fin 14/12 17:00) y el `2026/21` **no existe todavía** (ni como futuro). No hay sprint nuevo que vigilar: pasada corta, sin revisar el tablero.
+
+**🔴 Actúa ya** — nada nuevo (el cambio de sprint ya lo marcan en rojo los daily del 15 y el 16).
+
+**🟠 Vigila**
+- **Cambio de sprint con dos días de retraso**: lo que el equipo mueve desde el lunes cuenta en el sprint viejo (Jesús ya creó `ET-570`, `ET-571`, `ED-2219`). Hueco para `/inicio-sprint` hoy 12:30–16:00.
+- **Carga de Criminología Laurea, hoy**, sigue sin tarea en Jira (aviso del lunes, sin cumplir). Entra en el `/inicio-sprint`, con la de Máster de Profesorado (08/01).
+
+**⚪ Ruido**
+- Huso horario de MyUCAM y Harbor, sin tarea: ya están en la lista del `/inicio-sprint` del daily.
+
+**No mirado:** tablero, agenda, correo y cabina (sin sprint activo vigente no hay contra qué medir). `EQUIPO.md` incompleto.

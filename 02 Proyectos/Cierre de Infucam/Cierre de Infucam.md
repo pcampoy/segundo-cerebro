@@ -4,7 +4,7 @@ estado: en curso
 cliente: Gestión Económica, Títulos, Secretaría Central y SIE
 prioridad: Alta
 inicio: 2026-09-30
-fin_previsto: 2027-04-01
+fin_previsto: 2027-03-31
 jira: [DT-310]
 confluence: "~5c7cfc943fb39d723db25676/1245806594"
 palabras_clave: [Infucam]
@@ -25,7 +25,7 @@ tags: [proyecto, infucam, laurea, titulos, cierre, migracion]
 
 > **Objetivo:** apagar Infucam conservando lo que cada departamento necesita, y sacar un **plan de
 > cierre** acordado con Dirección TIC.
-> **Estado:** en curso · **Horizonte: cierre de 2026 y principios de 2027**
+> **Estado:** en curso · **Fin previsto: 31/03/2027** *(fijado por Pilar el 14/12/2026)*
 
 <!-- cabina:inicio estado -->
 > 🔴 **Rojo** — 1 bloqueo, 1 de más de 7 días hábiles.
@@ -174,6 +174,13 @@ Alfrescos anteriores al nuevo, y **migrar también los directorios de Infucam** 
 
 > **No se puede comprometer una fecha de apagado sin saber cuándo está el repositorio.**
 > Y después del apagado, **Alfresco pasa a ser la única puerta a los expedientes históricos**.
+
+## 📅 Hitos / fechas clave
+> Los lee el **vigía de proyectos** para avisarte solo (formato en la plantilla de proyecto).
+
+| Fecha | Hito | Tipo | Preparar | Estado |
+|---|---|---|---|---|
+| 31/03/2027 | Infucam apagado | deadline | 1 mes | pendiente |
 
 ## ✅ Pendientes
 

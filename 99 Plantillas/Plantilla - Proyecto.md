@@ -81,7 +81,14 @@ _Pendiente del primer `/cabina`: próxima reunión, últimas 5 actas y últimos 
 - 
 
 ## 📅 Hitos / fechas clave
-- 
+> Los lee el **vigía de proyectos** para avisarte solo. **Fecha:** `DD/MM/AAAA`, `sem. DD/MM/AAAA`
+> (esa semana), `MM/AAAA` (ese mes) o `T1 2027` (trimestre). **Tipo:** reunión · entrega · deadline
+> · hito · decisión. **Preparar:** cuánto antes empezar, en días hábiles (`10 días`, `3 semanas`,
+> `1 mes`); vacío = 2 semanas las reuniones, 1 semana el resto. **Estado:** pendiente · preparado
+> (ya está pedida/encarrilada) · hecho · aplazado · cancelado.
+
+| Fecha | Hito | Tipo | Preparar | Estado |
+|---|---|---|---|---|
 
 ## ✅ Pendientes
 - [ ] 

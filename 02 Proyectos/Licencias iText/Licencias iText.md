@@ -1,8 +1,8 @@
 ---
 tipo: proyecto
-estado: en curso
+estado: cerrado
 inicio: 2026-09-02
-fin: 
+fin: 2026-12-14
 jira: 
 confluence: 
 tags: [proyecto, licencias, itext, apryse, juridica]
@@ -12,7 +12,14 @@ tags: [proyecto, licencias, itext, apryse, juridica]
 > **Objetivo:** cerrar la situación de licencia de **iText (AGPLv3)** en las aplicaciones de la
 > UCAM, decidir por aplicación si se migra o se licencia, y dejar fijada la postura frente al
 > fabricante.
-> **Estado:** en curso · **Abierto el** 02/09/2026
+> **Estado:** 🗄️ **cerrado — "quedó en nada"** *(Pilar, 14/12/2026)* · **Abierto el** 02/09/2026
+
+> 🗄️ **Esto ya no es trabajo vivo.** Desde el **21/10/2026** el expediente lo lleva **Servicios
+> Jurídicos**, fuera del área de Pilar, y **no ha derivado en nada**: ni licencia contratada ni
+> migración. **Lo que queda aquí es el antecedente técnico** —el inventario de versiones reales, el
+> circuito mixto con Sigma y la sede, y la oferta del fabricante—, por si el asunto se reabre.
+> **Los pendientes de más abajo quedan congelados tal y como estaban**: no se tachan porque no se
+> resolvieron, simplemente dejaron de ser nuestros.
 
 > ⚠️ **Nota interna de trabajo.** Recoge análisis propio y posiciones aún no cerradas con Asesoría
 > Jurídica. No es un documento para compartir fuera del equipo tal cual.

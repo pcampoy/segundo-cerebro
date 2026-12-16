@@ -1,6 +1,6 @@
 ---
 tipo: proyecto
-estado: en curso
+estado: cerrado
 cliente: Biblioteca
 prioridad: Media
 inicio: 2026-09-07
@@ -26,7 +26,7 @@ tags: [proyecto, biblioteca]
 
 > **Objetivo:** que los alumnos nuevos lleguen solos a **Absysnet** en lugar de darlos de alta a mano en
 > Biblioteca. Es un proyecto pequeño: cuando la carga funcione sola, se cierra.
-> **Estado:** en curso · **Fin previsto:** por fijar
+> **Estado:** ✅ **terminado** · **Hito de cierre:** 31/10/2026 *(confirmado por Pilar el 14/12/2026)*
 
 <!-- cabina:inicio estado -->
 > 🟢 **Verde** — sin señales de alerta (sin datos de Jira).
@@ -91,11 +91,18 @@ _Ninguna acta de captura de requisitos asociada a este proyecto._
   dando de alta a mano. Pilar se compromete a preparar los datos con Alejandro → [[21-09-2026]]
 
 ## 📅 Hitos / fechas clave
-- 
+> Los lee el **vigía de proyectos** para avisarte solo (formato en la plantilla de proyecto).
+
+| Fecha | Hito | Tipo | Preparar | Estado |
+|---|---|---|---|---|
+| 31/10/2026 | Integración de usuarios en Absysnet terminada | hito | | hecho |
 
 ## ✅ Pendientes
-- [ ] Clave de Jira de la petición y fecha objetivo
-- [ ] Con Alejandro: qué datos necesita Absysnet y con qué frecuencia se cargan
+> Proyecto terminado el 31/10/2026: estos dos quedaron sin rellenar en la ficha y ya no bloquean nada.
+> Se dejan como constancia, no como trabajo vivo.
+
+- [x] ~~Clave de Jira de la petición y fecha objetivo~~ *(sin registrar; proyecto cerrado)*
+- [x] ~~Con Alejandro: qué datos necesita Absysnet y con qué frecuencia se cargan~~ *(resuelto en la ejecución)*
 
 ## 🔗 Enlaces
 - [[Cronograma de proyectos (hasta dic 2026)]]
