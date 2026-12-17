@@ -8,7 +8,7 @@ tags: [panel, pendientes, noviembre]
 > Abierto con Pilita el **11/11** con **lo que seguía vivo** en [[Pendientes - Octubre 2026]], que hizo de panel hasta hoy y queda como
 > **histórico** (allí están las citas, el contexto y el porqué de cada punto; aquí va **una línea por punto** con la fecha de origen).
 > Marca `- [x]` lo que cierres. Relacionado: [[Panel de control]] · [[JSM - Mis tickets]] · último repaso de correo y agenda: [[11-11-2026]].
-> **Última revisión:** 2026-12-16 **18:10** (daily del miércoles; correo repasado por la tarde tras reconectar Gmail) → [[16-12-2026]] · *sigue haciendo de panel en diciembre hasta que abramos `Pendientes - Diciembre 2026`*
+> **Última revisión:** 2026-12-17 **13:45** (daily del jueves, tardío) → [[17-12-2026]] · *sigue haciendo de panel en diciembre hasta que abramos `Pendientes - Diciembre 2026`*
 >
 > ⚠️ **No he cerrado nada al pasarlo.** Lo que tiene fecha ya vencida y huele a resuelto está abajo, en
 > **🗓️ Con fecha pasada — ¿lo cierro?**: dime cuáles y los tacho aquí y en octubre.
@@ -493,8 +493,31 @@ tags: [panel, pendientes, noviembre]
 - ⚪ 🧾 **Sigma `313254`** (fallos en cargas): corregido según Sigma, **parada unos días** en observación
 - ⚪ 📚 Calidad: nuevos planes de Educación Infantil en Laurea · Zoom: sincronización del calendario caducada (reautorizar en zoom.us)
 
+## 🆕 Novedades del 16/12 (tarde) al 17/12 (del correo; daily tardío, 13:33)
+
+- [ ] 🏁 **El `Desarrollo 2026/20` sigue activo** (tres días hábiles pasado su fin) → `/inicio-sprint` hoy, 13:00–15:45
+- [ ] 🎯 **Vistas para Pau vencen mañana (18/12)** y `RDC-109` sigue sin tocar → decidir: al `2026/21` o mover el hito → [[Reconocimientos]]
+- [ ] 🔐 **Harbor**: 153 CVE altos + 185 medios (17/12); altos en `campus-virtual`, `extraccion-canvas-vertica`, `jav-jira` y `docentia` → tarea en el `2026/21`
+- [ ] 🔑 **Contraseña UCAM**: caduca el sáb 19 → mañana es el último día hábil
+- ⚪ 📊 **Revisiones - Datos estadísticos** (hoy 11:00, convocada por ti, Meet): ¿es la *Reunión Open* de Lola? Si es así, ese punto se cierra
+- ⚪ 🎓 Andrés vuelve a recordar las **convocatorias de exámenes online** (16/12) · un alumno te invita a su tablero Trello de *SleighOps* (actividad de clase)
+- ⚪ 🧼 Read AI: último recordatorio del informe de la consultoría del 10/12 (alias `laureaacademic`) → con 🧼 Notetakers externos
+- ⚪ 📚 **Alma/Primo VE**: despedida del proyecto de implantación y transferencia a soporte (17/12)
+- ⚪ ✅ Cargas nocturnas y traspaso a Moodle PRE correctos; integración Canvas *correcta con avisos*
+
 ---
-## 💡 Sugerencia de foco (Pilita · 16/12)
+## 💡 Sugerencia de foco (Pilita · 17/12)
+
+> Jueves 17: la mañana ya ha pasado (daily tardío). Hueco de 13:00 a 15:45 y despedida de Qualtrics a las 15:45.
+
+1. **`/inicio-sprint` en el hueco de ahora.** Tres días con el sprint viejo abierto; mañana tienes clase y Junta, y el lunes ya es la semana de Navidad.
+2. **Decide qué pasa con las vistas de Pau.** Vencen mañana y `RDC-109` está sin empezar: o entran en el `2026/21` con fecha nueva, o se avisa a Pau hoy.
+3. **Confirma a María (Fisio) el 14/01, 09:30.** Lleva un día esperando y cierra el hito de prácticas de enero.
+4. **Cambia la contraseña hoy o mañana.** El sábado caduca y el lunes te encontrarías bloqueada.
+5. **En la despedida de Nerea, saca la fecha de "Compartir formación".** Dolo estará y es la misma gente.
+
+---
+## 💡 Sugerencia de foco anterior (Pilita · 16/12)
 
 > Miércoles 16: mañana encadenada (10:00, 11:00 y 11:30 solapadas), hueco de 12:30 a 16:00 y clase a las 16:00.
 
