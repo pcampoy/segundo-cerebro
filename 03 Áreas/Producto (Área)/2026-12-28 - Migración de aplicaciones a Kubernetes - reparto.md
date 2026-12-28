@@ -13,11 +13,15 @@ fecha: 2026-12-28
 | Persona | Aplicaciones |
 |---|---|
 | **Juanma** | Learning Agreement (gestión y alumnos) · Facturas · TFG/TFM · HEP |
-| **Alex** | Buscador de personas (es **Personas UCAM**, `ED-2232`, en curso) · Talleres · Asignación Sede |
+| **Alex** | Buscador de personas · Talleres · Asignación Sede |
 | **Paco** | Asistencia y Exención |
 | **Pablo y Paco** | Reconocimientos oficiales (es de Paco; Pablo le echa una mano) · Visor de procesados · Toolbox |
 | **Alejandro** | Flexi Lab |
 | **Jesús** | Ninguna asignada; puede echar una mano |
+
+### Fuera de este reparto
+- **personasucam** (Personas UCAM): la va a rehacer **Alejandro** en una **aplicación nueva**, que de momento está en pruebas. Nombre propuesto, provisional: **personasManager** *(Pilar, 28/12/2026)*. No es el Buscador de personas, que lo lleva Alex.
+  - **Decisión (Pilar, 28/12/2026):** mientras tanto, Alex **sigue** con la modernización de la personasucam actual para pasarla a Kubernetes (`ED-2232`).
 
 ## ⏳ Pendiente
 - [ ] **Encuestas**: hablar con Álvaro Sancho el plazo. Si es de más de 1 mes, la migramos nosotros
