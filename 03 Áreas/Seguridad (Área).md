@@ -27,6 +27,10 @@ El detalle día a día está en la sección *🚨 Seguridad* de [[Pendientes - O
   - En `aplicaciones.ucam.edu` está la **Asistencia antigua** (`/asistencia`), según el catálogo de aplicaciones.
   - 🔧 **Paco** termina esa funcionalidad (los listados) entre el 22 y el 23/12/2026 y **avisa a Pilar** cuando acabe.
   - 🔑 **Pilar decide** cuándo se encienden de nuevo las máquinas.
+- ⛔ **`inf.ucam.edu` — máquina apagada por Sistemas** *(Pilar, 28/12/2026)*
+  - Antes solo estaba cortado el acceso desde fuera de la universidad: lo hizo Comunicaciones (Ignacio Ros) el 23/12 en `TICAM-16898`, autorizado por Miguel Ángel; en principio, hasta el lunes 28/12.
+  - ❓ *Falta:* desde cuándo está apagada, hasta cuándo y quién decide encenderla.
+  - Las aplicaciones que siguen ahí están en [[2026-12-28 - Migración de aplicaciones a Kubernetes - reparto]].
 - **Campañas de suplantación** sin verificar y peticiones de cambio de credenciales que llegan por correo.
 - **Notetakers externos** y apps de terceros con permiso sobre la cuenta de Google.
 - **Credenciales que circulan por correo** o que nadie reconoce: preguntar, revocar y rotar.

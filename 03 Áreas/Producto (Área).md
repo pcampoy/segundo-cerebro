@@ -66,6 +66,7 @@ tags: [área, producto]
   visualización del mapa docente de Prado.*
 - ⛔ **`aplicaciones.ucam.edu` y `apptest.ucam.edu` — apagadas hasta siguiente aviso** *(22/12/2026)* → detalle en [[Seguridad (Área)]], *Frentes abiertos*
 - 🐳 **Migración a Kubernetes de lo que queda en `inf.ucam.edu`** *(28/12/2026)* → reparto por persona en [[2026-12-28 - Migración de aplicaciones a Kubernetes - reparto]]
+- ⛔ **`inf.ucam.edu` — máquina apagada por Sistemas** *(Pilar, 28/12/2026)*: detalle en [[Seguridad (Área)]], *Frentes abiertos*
 - 🔑 **Login de Microsoft — lo que queda** *(según Pilar, 28/12/2026)*
   - [ ] **Encuestas**: pendiente de la conversación con Álvaro Sancho → [[2026-12-28 - Migración de aplicaciones a Kubernetes - reparto]]
   - [ ] **Cuaderno de doctorado**: se usa muy esporádicamente, así que **hay que pasarla** *(Pilar, 28/12/2026)*. `ED-1971`, de Paco, sin empezar. ❓ La tarea pide un formulario contra LDAP, no Microsoft: aclarar cuál de los dos
@@ -73,6 +74,7 @@ tags: [área, producto]
   - 🔄 **Documentación de Secretaría**: no se migra; la sustituirá el **gestor documental** que está haciendo Jesús (`GESTDOC`) *(Pilar, 28/12/2026)*
   - ✅ **MFA de `inf`**: ya no se usa; la ha sustituido `jav-reset-doblefactor`, que está en Kubernetes *(Pilar, 28/12/2026)*
     - [ ] **Hablar con Ignacio Ros** (Comunicaciones) para que los usuarios que entren con MFA se redirijan a Microsoft
+    - [ ] **Quitar el MFA antiguo de `inf`**, cuando la redirección esté hecha *(Pilar, 28/12/2026)*
 - **Gestión de permisos** — se accede por <https://gestionpermisos.ucam.edu/> *(apuntado el 22/09/2026)*
 - **Tramita** — la **sede electrónica**. Proyecto de Jira `ET`, lo lleva **Jesús March**.
   📌 **Toda tarea de sede va a `ET` y a Jesús**, y su documentación al espacio `ESE` de
