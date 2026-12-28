@@ -14,9 +14,9 @@ historias_total:
 historias_hechas: 
 puntos_total: 
 puntos_hechos: 
-ultima_actividad: 2026-09-09
-proxima_reunion: 
-actualizado: 2026-10-30T14:49
+ultima_actividad: 2026-12-17
+proxima_reunion: 2027-01-14 09:30
+actualizado: 2026-12-18T11:56
 componente: "Fisioterapia, Medicina + Reuniones, Desarrollo, Análisis"
 alerta: verde
 alerta_desde: 2026-10-26
@@ -30,7 +30,7 @@ tags: [proyecto, practicas, medicina, fisioterapia, podologia, fp, dpo]
 
 <!-- cabina:inicio estado -->
 > 🟢 **Verde** — sin señales de alerta (sin datos de Jira).
-> *Calculado por `/cabina` el 30/10/2026 14:49.*
+> *Calculado por `/cabina` el 18/12/2026 11:56.*
 <!-- cabina:fin estado -->
 
 ## 📈 Avance
@@ -57,7 +57,7 @@ _Sin datos de Jira._
 
 ## 📝 Requisitos
 <!-- cabina:inicio requisitos -->
-- [[2026-09-09 - Automatización prácticas - Fisioterapia y Podología]] — `publicado` · reunión del 09/09/2026, hace 34 días hábiles
+- [[2026-09-09 - Automatización prácticas - Fisioterapia y Podología]] — `publicado` · reunión del 09/09/2026, hace 66 días hábiles
 <!-- cabina:fin requisitos -->
 
 ## ⚖️ Decisiones
@@ -76,12 +76,13 @@ _Sin datos de Jira._
 
 ## 📅 Agenda y correo
 <!-- cabina:inicio agenda -->
-**Próxima reunión:** _ninguna en los próximos 30 días con las palabras clave de la ficha._
+**Próxima reunión:** 14/01/2027 09:30 — Prácticas externas - Fisioterapia y Medicina
 
 **Últimas actas** (1 de 1):
 - [[2026-09-09 - Automatización prácticas - Fisioterapia y Podología]] — 09/09/2026 · `publicado`
 
-**Correo reciente:** _ningún asunto con las palabras clave en los últimos 30 días._
+**Correo reciente** (asuntos de los últimos 30 días; el contenido sigue en Gmail):
+- 17/12/2026 — Re: Planificación Medicina · Pilar
 <!-- cabina:fin agenda -->
 
 ---
@@ -116,6 +117,7 @@ Precisado por Pilar el **08/10/2026**:
 | Fecha | Hito | Tipo | Preparar | Estado |
 |---|---|---|---|---|
 | 14/01/2027 | Reunión con Fisioterapia y Medicina | reunión | 3 semanas | preparado |
+| 22/01/2027 | App - Planificación Medicina (reunión con Medicina) | reunión | 2 semanas | preparado |
 
 ## 🧩 Alcance
 
@@ -135,7 +137,7 @@ La gestión de prácticas externas ya está rodada en otros ámbitos, y esto es 
 
 ## ✅ Pendientes
 
-- [ ] **Convocar la primera reunión con Medicina** para finales de diciembre de 2026.
+- [x] **Convocar la primera reunión con Medicina** → convocada el 17/12/2026 para el **22/01/2027** a las 10:00.
 - [ ] Planificar las **reuniones de requisitos** de Fisioterapia/Podología y FP.
 - [ ] Redactar la **DPO de forma que lo evaluable en 2026 sean los requisitos**, no el desarrollo.
 - [ ] Al preparar la **DPO 2027**, meter este proyecto también en la de **Paco** (volcados a Laurea).
@@ -148,6 +150,7 @@ La gestión de prácticas externas ya está rodada en otros ámbitos, y esto es 
 |---|---|
 | **08/10/2026** | Pilar lo fija como proyecto importante y objetivo de DPO de **Juan Manuel** y **Alex (Alejandro Aix)**. Precisa el calendario: requisitos en 2026, proyecto en 2027 |
 | **16/12/2026** | Se convoca la **reunión con Fisioterapia y Medicina** para el **14/01/2027** a las 9:30 en la Sala de trabajo TIC. **Paco** entra en el proyecto |
+| **17/12/2026** | Se convoca **App - Planificación Medicina** para el **22/01/2027** a las 10:00 en la Sala de trabajo TIC: equipo (Pilar, Juanma, Alex, Paco), Dolo (SOIL) y Medicina |
 
 ## 🔗 Enlaces
 

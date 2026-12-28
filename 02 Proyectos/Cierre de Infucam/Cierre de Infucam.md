@@ -9,14 +9,14 @@ jira: [DT-310]
 confluence: "~5c7cfc943fb39d723db25676/1245806594"
 palabras_clave: [Infucam]
 semaforo: rojo
-avance: 0
+avance: 100
 historias_total: 1
-historias_hechas: 0
+historias_hechas: 1
 puntos_total: 
 puntos_hechos: 
-ultima_actividad: 2026-10-21
+ultima_actividad: 2026-11-10
 proxima_reunion: 
-actualizado: 2026-10-30T14:49
+actualizado: 2026-12-18T11:56
 alerta: rojo
 alerta_desde: 2026-10-26
 tags: [proyecto, infucam, laurea, titulos, cierre, migracion]
@@ -29,23 +29,22 @@ tags: [proyecto, infucam, laurea, titulos, cierre, migracion]
 
 <!-- cabina:inicio estado -->
 > 🔴 **Rojo** — 1 bloqueo, 1 de más de 7 días hábiles.
-> Otras señales: 1 tarea quieta 7 días hábiles o más.
-> *Calculado por `/cabina` el 30/10/2026 14:49.*
+> Otras señales: 26 días hábiles sin actividad (Jira, actas y correo).
+> *Calculado por `/cabina` el 18/12/2026 11:56.*
 <!-- cabina:fin estado -->
 
 ## 📈 Avance
 <!-- cabina:inicio avance -->
-**0 %** por número de tareas · 0 de 1 tareas hechas.
+**100 %** por número de tareas · 1 de 1 tareas hechas.
 
-**En el sprint activo** (1):
-- `DT-310` Viabilidad de cierre de Infucam: — EN CURSO · Pilar
+_Nada de este proyecto en el sprint activo._
 <!-- cabina:fin avance -->
 
 ## 👀 Lo que pide atención
 
 **Tareas quietas** (7 días hábiles o más sin moverse)
 <!-- cabina:inicio quietas -->
-- `DT-310` Viabilidad de cierre de Infucam: — EN CURSO, **7 días hábiles** quieta · Pilar
+_Ninguna._
 <!-- cabina:fin quietas -->
 
 **Bloqueos** — quién espera a quién
@@ -89,12 +88,7 @@ _Ninguna acta de captura de requisitos asociada a este proyecto._
 - [[2026-10-09 - Cierre de Infucam con Gestión Económica]] — 09/10/2026 · `acta`
 - [[2026-10-08 - Exportación de datos Infucam con Títulos]] — 08/10/2026 · `acta`
 
-**Correo reciente** (asuntos de los últimos 30 días; el contenido sigue en Gmail):
-- 14/10/2026 — Volcado de información de INFUCAM · mdmartinez
-- 08/10/2026 — Cierre de Infucam y soluciones · afernandez
-- 07/10/2026 — INFUCAM no operativo – Emisión de certificados · mdmartinez
-- 06/10/2026 — Cierre de Infucam y migración de datos · maguillen
-- 01/10/2026 — Cierre de INFUCAM: acceso de Títulos Propios a los expedientes · maguillen
+**Correo reciente:** _ningún asunto con las palabras clave en los últimos 30 días._
 <!-- cabina:fin agenda -->
 
 ---

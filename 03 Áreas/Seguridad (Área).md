@@ -21,6 +21,12 @@ El detalle día a día está en la sección *🚨 Seguridad* de [[Pendientes - O
 - **Revisión de ciberseguridad de aplicaciones** (convocada por Dirección TIC, 19/10/2026): el informe
   es confidencial y no se copia aquí. Sesiones de seguimiento: *Seguridad Código Apps* y
   *Repositorios DTIC*.
+- ⛔ **`aplicaciones.ucam.edu` y `apptest.ucam.edu` — apagadas hasta siguiente aviso** *(22/12/2026)*
+  - **Motivo:** se han apagado en previsión de posibles ataques.
+  - **Alcance:** afecta solo a los listados que se están sacando desde las titulaciones, que se van de vacaciones el 22/12/2026.
+  - En `aplicaciones.ucam.edu` está la **Asistencia antigua** (`/asistencia`), según el catálogo de aplicaciones.
+  - 🔧 **Paco** termina esa funcionalidad (los listados) entre el 22 y el 23/12/2026 y **avisa a Pilar** cuando acabe.
+  - 🔑 **Pilar decide** cuándo se encienden de nuevo las máquinas.
 - **Campañas de suplantación** sin verificar y peticiones de cambio de credenciales que llegan por correo.
 - **Notetakers externos** y apps de terceros con permiso sobre la cuenta de Google.
 - **Credenciales que circulan por correo** o que nadie reconoce: preguntar, revocar y rotar.

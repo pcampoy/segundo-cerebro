@@ -127,3 +127,18 @@ Cierre hoy 17:00; quedan **~59 abiertas** para repartir entre el `2026/21` y el 
 - Huso horario de MyUCAM y Harbor, sin tarea: ya están en la lista del `/inicio-sprint` del daily.
 
 **No mirado:** tablero, agenda, correo y cabina (sin sprint activo vigente no hay contra qué medir). `EQUIPO.md` incompleto.
+
+## 2026-12-18 11:10 — viernes (pasada programada, fuera de sprint)
+
+**Situación:** el `2026/20` sigue **activo** (fin 14/12) y el `2026/21` sigue sin existir. **Cuarto día hábil** de retraso; es el último día antes de la semana de Navidad (turno A el 23/12).
+
+**🔴 Actúa ya**
+- **Cambio de sprint (empeora desde el miércoles):** desde el 15/12 se han creado **15 tareas** en el sprint viejo (Paco: `GES-301`, `AS-617`…`AS-620`, `WD-432`, `ED-2220`; Jesús: `ET-570`…`ET-573`, `IN-596`…`IN-598`, `ED-2219`), 5 ya cerradas, que contarán en el `2026/20`. Si no se hace hoy, el lunes 21 (primera Revisión de mitad de sprint) no habrá sprint que revisar y las genéricas de enero quedan para la semana de turnos. → Palanca: `/inicio-sprint` en el hueco de **14:00–15:00** (tras la Junta), metiendo `ED-2210` y `RDC-109`.
+
+**🟠 Vigila** — nada más.
+
+**⚪ Ruido**
+- **Criminología Laurea: cumplido.** Ya tiene `GES-301` (Paco, vence 24/12) y `TICAM-16705` en curso. Se cierra el aviso del 14 y el 16.
+- Harbor, huso horario de MyUCAM, TESEO e incidencias SEO sin tarea: ya están en la lista del `/inicio-sprint` del daily de hoy.
+
+**No mirado:** tablero completo, agenda, correo y cabina (sin sprint vigente no hay contra qué medir). `EQUIPO.md` incompleto.

@@ -64,6 +64,7 @@ tags: [área, producto]
   📌 **"La oferta" es el mapa docente**: son la misma cosa, no dos asuntos distintos.
   🟢 *05/10: contactado por fin con la CARM y **acceso concedido al entorno de pruebas**; resuelta la
   visualización del mapa docente de Prado.*
+- ⛔ **`aplicaciones.ucam.edu` y `apptest.ucam.edu` — apagadas hasta siguiente aviso** *(22/12/2026)* → detalle en [[Seguridad (Área)]], *Frentes abiertos*
 - **Gestión de permisos** — se accede por <https://gestionpermisos.ucam.edu/> *(apuntado el 22/09/2026)*
 - **Tramita** — la **sede electrónica**. Proyecto de Jira `ET`, lo lleva **Jesús March**.
   📌 **Toda tarea de sede va a `ET` y a Jesús**, y su documentación al espacio `ESE` de

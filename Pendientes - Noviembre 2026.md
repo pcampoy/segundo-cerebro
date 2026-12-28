@@ -8,7 +8,7 @@ tags: [panel, pendientes, noviembre]
 > Abierto con Pilita el **11/11** con **lo que seguía vivo** en [[Pendientes - Octubre 2026]], que hizo de panel hasta hoy y queda como
 > **histórico** (allí están las citas, el contexto y el porqué de cada punto; aquí va **una línea por punto** con la fecha de origen).
 > Marca `- [x]` lo que cierres. Relacionado: [[Panel de control]] · [[JSM - Mis tickets]] · último repaso de correo y agenda: [[11-11-2026]].
-> **Última revisión:** 2026-12-17 **13:45** (daily del jueves, tardío) → [[17-12-2026]] · *sigue haciendo de panel en diciembre hasta que abramos `Pendientes - Diciembre 2026`*
+> **Última revisión:** 2026-12-23 (daily tardío; Pilar libra hasta el 27) → [[23-12-2026]] · *sigue haciendo de panel en diciembre hasta que abramos `Pendientes - Diciembre 2026`*
 >
 > ⚠️ **No he cerrado nada al pasarlo.** Lo que tiene fecha ya vencida y huele a resuelto está abajo, en
 > **🗓️ Con fecha pasada — ¿lo cierro?**: dime cuáles y los tacho aquí y en octubre.
@@ -402,7 +402,7 @@ tags: [panel, pendientes, noviembre]
 
 - [x] 🟡 🔁 **Eloi (Sigma)** *(contestado el 09/12 a las 12:55, del correo; lo que sigue abierto está en Novedades del 09/12 al 10/12)* pregunta el 04/12 *"cómo lleváis los preparativos de la nueva carga"*. Sin respuesta; es la tercera vez que Sigma tira del hilo → enlaza con 🔁 Migraciones. **09/12 12:57: Pilar está revisando las migraciones de expedientes con Jesús** → ya hay material para contestar antes de la consultoría del jueves 10
 - [x] 🎓 **Alumno de 3º · Práctica 2**: la entrega de Canvas no admite `.zip` (04/12) *(contestado el 09/12, del correo)*
-- [ ] 🩺 **Medicina · convocar reunión después de Navidad** — compromiso tuyo del 07/12; Prácticas Medicina espera indicaciones (09/12). En Zoom si la quieres transcribir → [[Prácticas externas - Medicina, Fisioterapia y FP]]
+- [x] *(convocada el 22/01, 10:00 — visto en la agenda el 18/12; en Meet)* 🩺 **Medicina · convocar reunión después de Navidad** — compromiso tuyo del 07/12; Prácticas Medicina espera indicaciones (09/12). En Zoom si la quieres transcribir → [[Prácticas externas - Medicina, Fisioterapia y FP]]
 - [ ] ⏱️ **Tempo**: dos planillas de Fran para aprobar (23–29/11 y 30/11–06/12) · 👤 **MENTOR**: notificaciones de Juanma y de Alex por validar (04/12)
 - [x] 🖨️ ~~Recoger en reprografía las 21 copias del examen final online de IR~~ *(listas a las 10:46; **exámenes entregados al departamento**, me lo confirma Pilar el 09/12 a las 12:57)*
 - [ ] 🧹 **Trello**: revocar el token de *SleighOps script* (acceso de escritura a todos tus tableros) cuando acabe Operación Trineo (lun 14)
@@ -450,7 +450,7 @@ tags: [panel, pendientes, noviembre]
 
 ## 🆕 Novedades del 11/12 (tarde) al 14/12 (del correo)
 
-- [ ] 🛡️ **Aviso de caducidad de contraseña** (`@notify.ucam.edu`, 13/12): el texto plano mete una dirección personal de Gmail que el HTML no tiene. Sin enlaces. Probable fallo de plantilla, pero **cambiarla entrando a mano en UCAM Personas** (caduca hacia el 19/12) y, si quieres, preguntar a Sistemas
+- [x] *(contraseña cambiada, 18/12)* 🛡️ **Aviso de caducidad de contraseña** (`@notify.ucam.edu`, 13/12): el texto plano mete una dirección personal de Gmail que el HTML no tiene. Sin enlaces. Probable fallo de plantilla, pero **cambiarla entrando a mano en UCAM Personas** (caduca hacia el 19/12) y, si quieres, preguntar a Sistemas
 - [ ] 🧼 **tl;dv** conectado a tu correo/calendario (resumen semanal *"pick the meetings to record"*, 14/12) → revocar el acceso. Con 🧼 Notetakers externos
 - [ ] 🎓 **Luz · segundo examen el 16/01, 16:00–19:00**, para el alumno que hace parcial + final (14/12) → contestar
 - [ ] 🤖 **Miguel Ángel · Reconocimientos con otra titulación** (Odontología o Medicina) para el modelo de Paco Arcas (13/12) → decidir qué datos y anonimizados → [[Reconocimientos]]
@@ -482,11 +482,11 @@ tags: [panel, pendientes, noviembre]
 
 - [x] 🎓 **Luz · examen del 16/01**: resuelto el 14/12 (*"VALE"*) *(cerrado por correo, 16/12)*
 - [x] 🩺 **Medicina**: propuestos **20, 21 ó 22/01** por la mañana (16/12, 18:01). Falta fecha y **convocar en Zoom** *(cerrado el "convocar"; queda la convocatoria)*
-- [ ] 🩺 **María (Fisio)**: propone **jue 14/01, 09:30** con Daniel (Calidad) → confirmar, en Zoom si se puede
-- [ ] 🧾 **MENTOR**: validar las vacaciones de **Alejandro Aix** (días restantes; RRHH le autoriza el 7 y 8/01) y de **Juanma** (a cuenta de 2027)
+- [x] *(convocada por ti el 16/12, Meet + Sala TIC — visto en la agenda el 18/12)* 🩺 **María (Fisio)**: propone **jue 14/01, 09:30** con Daniel (Calidad) → confirmar, en Zoom si se puede
+- [x] *(validadas, 18/12)* 🧾 **MENTOR**: validar las vacaciones de **Alejandro Aix** (días restantes; RRHH le autoriza el 7 y 8/01) y de **Juanma** (a cuenta de 2027)
 - [ ] 📊 **Qualtrics · reunión de "Compartir formación"**: sin fecha; Dolo ha dado huecos para jue y vie
 - [ ] 📂 **Reunión Open** (Lola, 16/12): pendiente de hora
-- [ ] 🎓 **Convocatorias de enero en el Campus Virtual**, 15 días antes: la del 16/01 **antes de vacaciones**; la del 30/01, antes del 15/01
+- [x] 🎓 **Convocatorias de enero en el Campus Virtual** *(ya publicadas, online y presencial — confirmado por Pilar el 17/12)*
 - [ ] 🎓 **Grabaciones de Zoom del curso 25-26**: último aviso de borrado (16/12)
 - [ ] 🛡️ **Restablecimiento de contraseña** del 14/12, 17:20: confirmar que lo pediste tú
 - ⚪ ✅ **Implemental**: datos de planificación de 1º y 2º enviados el 15/12 (falta el 2.º semestre de CAFD) · ✅ **Nerea**: despedida movida a jue 17, 15:45
@@ -495,18 +495,96 @@ tags: [panel, pendientes, noviembre]
 
 ## 🆕 Novedades del 16/12 (tarde) al 17/12 (del correo; daily tardío, 13:33)
 
-- [ ] 🏁 **El `Desarrollo 2026/20` sigue activo** (tres días hábiles pasado su fin) → `/inicio-sprint` hoy, 13:00–15:45
-- [ ] 🎯 **Vistas para Pau vencen mañana (18/12)** y `RDC-109` sigue sin tocar → decidir: al `2026/21` o mover el hito → [[Reconocimientos]]
+- [x] 🏁 **El `Desarrollo 2026/20` sigue activo** (tres días hábiles pasado su fin) → `/inicio-sprint` hoy, 13:00–15:45 *(cerrado en el diario del 18/12: `2026/21` activo 15/12 → 11/01)*
+- [x] 🎯 **Vistas para Pau vencen mañana (18/12)** y `RDC-109` sigue sin tocar → decidir: al `2026/21` o mover el hito → [[Reconocimientos]] *(enviada la vista a Álvaro el 17/12, 17:40; falta su OK y mover `RDC-109` en Jira)*
 - [ ] 🔐 **Harbor**: 153 CVE altos + 185 medios (17/12); altos en `campus-virtual`, `extraccion-canvas-vertica`, `jav-jira` y `docentia` → tarea en el `2026/21`
-- [ ] 🔑 **Contraseña UCAM**: caduca el sáb 19 → mañana es el último día hábil
+- [x] *(cambiada, 18/12)* 🔑 **Contraseña UCAM**: caduca el sáb 19 → mañana es el último día hábil
 - ⚪ 📊 **Revisiones - Datos estadísticos** (hoy 11:00, convocada por ti, Meet): ¿es la *Reunión Open* de Lola? Si es así, ese punto se cierra
 - ⚪ 🎓 Andrés vuelve a recordar las **convocatorias de exámenes online** (16/12) · un alumno te invita a su tablero Trello de *SleighOps* (actividad de clase)
 - ⚪ 🧼 Read AI: último recordatorio del informe de la consultoría del 10/12 (alias `laureaacademic`) → con 🧼 Notetakers externos
 - ⚪ 📚 **Alma/Primo VE**: despedida del proyecto de implantación y transferencia a soporte (17/12)
 - ⚪ ✅ Cargas nocturnas y traspaso a Moodle PRE correctos; integración Canvas *correcta con avisos*
 
+## 🆕 Novedades del 17/12 (tarde) al 18/12 (del correo; daily tardío, 11:54)
+
+- [x] *(validados, 18/12)* 🧾 **MENTOR · validar descansos de Navidad hoy** (plazo RRHH: antes del 19/12): Jesús (desde el 28/12, pedido hoy), Alejandro Aix (7-8/01) y Juanma (a cuenta de 2027)
+- [x] *(reunión con Ginés convocada: **lun 28/12, 09:00**)* 🧪 **TESEO ↔ TESELAPhD** (Ginés, Investigación, 17/12): visto bueno de Miguel Ángel a un webservice puente; piden IP de origen, siglas/código y responsable con documento para el acceso a PRE → decidir quién lo lleva (va a ti y a Alejandro S.)
+- [x] *(comunicado a Juanma y Alicia, 18/12; **Laurea no es código nuestro**, no se puede arreglar desde Desarrollo)* 🔍 **SEO · Semrush** (Comunicación, 17-18/12): 74 duplicadas en guías docentes de Laurea, 15 en `personas.ucam.edu`, 42 fichas de estudios propios con logo roto y título vacío → acusar recibo y planificar
+- [ ] 🎫 **`TICAM-15097`**: Adrián dice que no hace falta acceso adicional → cerrarla
+- [ ] 🔐 **Harbor**: +24 CVE altos esta noche (sobre los 153 de ayer) → tarea en el `2026/21`
+- [x] 🩺 **Fisio 14/01, 09:30** y **Medicina 22/01, 10:00**: convocadas por ti (Meet + Sala TIC) *(visto en la agenda el 18/12)*. Si se quieren transcribir, pasarlas a Zoom
+- ⚪ 🧾 Sigma: corte eléctrico en su CPD, recargan las tablas `I_` (independiente de `313254`) · `313368` (MOVS) cambia de estado
+- ⚪ 🧾 RRHH: falta de marcajes de Juanma el 17/12 · ⚪ Felicitaciones de Implemental y de un antiguo contacto de Sigma
+
+## 🆕 Novedades del 18/12 (tarde) al 22/12 (del correo; sin daily el lun 21)
+
+- [ ] ⏱️ **Tempo · planillas del 14-20/12** sin aprobar (Alejandro S., Jesús, Paco, Alejandro Aix y, según el brief, Pablo) → **hoy**, antes del descanso
+- [ ] ✅ **`TICAM-16800`** · Datos IP para el webservice TESEO: aprobación a tu nombre (22/12) → antes de la reunión técnica del **lun 28, 09:00**
+- [x] 🧾 **DPD · ejercicio de derechos** (baja y oposición a cesión, 21/12): comprobar en nuestras BD y confirmar a la DPD *(contestado por Pilar el 22/12 a las 12:44, con acuse de recibo; del correo)*
+- [ ] 🎓 **Luz · exámenes de incidencias de IR**: el nombre tiene que ir dentro del folio (22/12)
+- [ ] 🔐 **Bitbucket**: Adrián (21/12) pide revisar licencia, grupos y permisos de pipelines → reunión **hoy 13:00**; build minutes al 100 %
+- [ ] 🔐 **Harbor (vigilante, 22/12)**: creadas `GESTDOC-25` (Jesús) y `AS-625` (Paco) · `RDC-113` con 2 CVE nuevos sin anotar (Pablo) · **¿de quién es `preclinistock`?** · los dos resúmenes del **20/12** sin leer por tamaño: revisar a mano (`campus-virtual`, `acceso`…)
+- [ ] 🎫 **JSM**: ~~`TICAM-16829` y `TICAM-16667` (Tramita) → Jesús~~ *(finalizados el 22/12)* · `SUCAM-25713` → Nivel 2 (Paco) · patrón de **8 tickets de asistencia** mal registrada · `TICAM-15097` → cerrar o devolver
+- [ ] 📌 **Arrastrados del acta del 23-24/11** (cazador): tarea de Spring Security para Docentia · reparto de `RDCO-182`…`188` · tarea del BONO CAMPUS · justificar marcajes en RRHH (17, 19 y 28/11)
+- [ ] 🧹 **Reserva huérfana** "Campus Virtual" en la Sala de Dirección, hoy 11:30–13:30 → liberar si no se usa
+- ⚪ 📱 **appCRUE caído** por incidente de ciberseguridad en Universia (21/12); Manuel Jesús (Área Web) ha rotado el OAuth · ¿tenemos integraciones nuestras?
+- ⚪ 🗺️ **PRADO / Máster de Profesorado**: Juanma ha abierto la fase nueva y cargado la oferta pública (22/12). Encarrilado
+- ⚪ 🩺 **Enfermería**: 12 alumnos recolocados, cambio pendiente en la app (21/12)
+- ⚪ 🧩 **Licencias Atlassian**: Adaptavist ya lo gestiona y prepara cotización (Adrián, 21/12) → el arrastre se puede tachar
+- ⚪ 🎓 TFG: reunión de seguimiento el **lun 18/01, 10:00** (Antonio Llanes) · convocatoria de exámenes de enero publicada (18/12)
+- ⚪ 🧾 Sigma `313254` resuelta (21/12) · Canvas: error el 20/12, bien el 21/12
+
+## 🆕 Novedades del 22/12 (tarde) al 23/12 (del correo)
+
+- [ ] 🔐 **Harbor · CVE crítico de Tomcat en 13 imágenes** (23/12), corregido en 11.0.29, **sin tareas** → decidir: una por persona (6) o una por imagen. Reparto en [[23-12-2026]]. Además, uno alto (expat) en otras 11 y `preclinistock` sin responsable. *Incluye los dos resúmenes del 20/12, ya leídos*
+- [ ] 🔁 **Sigma · copia de PRE** para la carga limpia de expedientes: pedida el 23/12 estaría el lun 28; no consta. Falta decirles cuántas líneas se cargaron → Jesús
+- [ ] 🌐 **Servidores limitados a la red interna** (Sistemas, 23/12): falta la decisión sobre `inf` (Reconocimientos oficiales dejaría de funcionar desde fuera) · preguntar a Adrián por `login` y `cas`
+- [ ] 🚨 **`TICAM-16881`** sin asignar (22/12): decidir a quién va y resolverlo **antes de encender Apptest**
+- [ ] ⛔ **`TICAM-16885`**: máquinas apagadas el 23/12; espera tu confirmación. Falta el aviso de Paco
+- [ ] 📊 **Qualtrics**: mandar la invitación del **jue 14/01, 11:30** (confirmado por cuatro)
+- [ ] 🎫 **JSM a Nivel 2**: `SUCAM-25759`, `25758`, `25752` y `25713` → Paco · `TICAM-16895` → Juanma
+- [ ] ⏱️ **Tempo**: planilla de Jesús del 21-27/12
+- [ ] 🧾 **RRHH**: Alejandro S. sin marcajes el 22/12
+- ⚪ 🧩 **Tempo pasa a Forge**: fecha tope 31/01/2027 (quien administre Jira)
+- ⚪ 🔧 **Bitbucket**: tu acceso a *DES-MICROSERVICIOS* pasa a solo escritura (22/12)
+- ⚪ 📱 **Symposium / appCRUE**: clave rotada (Adrián, 23/12)
+- ✅ `RDC-109`, `AS-625`, `TICAM-16829`, `TICAM-16667` y `TICAM-16634` finalizadas · ✅ planificación de 1º y 2º reenviada a Implemental (22/12)
+
 ---
-## 💡 Sugerencia de foco (Pilita · 17/12)
+## 💡 Sugerencia de foco (Pilita · 23/12, para el lunes 28)
+
+> Miércoles 23: libras. Esto es para la vuelta, el **lunes 28**, que empieza con TESEO a las 09:00.
+
+1. **Aprueba `TICAM-16800` antes de las 9:00.** Son dos IP que Ginés necesita en esa reunión; sin ellas, la reunión no avanza.
+2. **Decide el reparto del CVE crítico.** Trece imágenes con el mismo arreglo: una tarea por persona basta, y quien esté de turno B puede empezar ese mismo día.
+3. **Pregunta por `login` y `cas`.** Si algo depende de ellos desde fuera, se notará cuando los alumnos vuelvan a conectarse.
+4. **Confirma con Jesús la copia de PRE.** Sin ella, la prueba de expedientes se va a enero.
+5. **Mueve o defiende el hito de Alfresco del 31/12.** Te quedan tres días de trabajo y la ficha está en rojo.
+
+---
+## 💡 Sugerencia de foco anterior (Pilita · 22/12)
+
+> Martes 22, **último día antes del descanso** (fuera del 23 al 27). Responsables a las 10:00 y Bitbucket a las 13:00; hueco de 11:30 a 13:00.
+
+1. **Aprueba las planillas de Tempo y `TICAM-16800` en el hueco de las 11:30.** Son dos clics que, si no salen hoy, bloquean una semana a cinco personas del equipo y a TESEO, que vuelve el lunes 28.
+2. **Usa Responsables para dejar repartida tu ausencia.** Darwin y Tangram del miércoles, `DT-313` y el hito de Alfresco del 31/12, y quién atiende el JSM urgente de Tramita.
+3. **Lleva a Bitbucket el caso de Universia.** La intrusión entró por un pipeline; es el argumento para decidir hoy quién los toca, sin cargar todo en Sistemas.
+4. **Pásale a alguien los dos resúmenes de Harbor del 20/12.** Nadie los ha leído y probablemente hay imágenes sin tarea (`campus-virtual`, `acceso`); con el equipo de turno puede hacerse esta semana.
+5. **Si sobra un rato, reparte `RDCO-182`…`188`.** Es la quinta vez que se apunta; sin persona no avanzan durante las vacaciones.
+
+---
+## 💡 Sugerencia de foco anterior (Pilita · 18/12)
+
+> Viernes 18: la clase ya ha pasado y a las 12:00 está la Junta EPS. Te queda el hueco de 14:00 a 15:00.
+
+1. **Valida los descansos en MENTOR antes de la Junta.** El plazo de RRHH acaba hoy y bloquea a tres personas del equipo.
+2. **Cambia la contraseña.** Caduca mañana; el lunes te encontrarías bloqueada y en plena semana de Navidad.
+3. **`/inicio-sprint` en el hueco de las 14:00.** Cuatro días con el sprint viejo abierto; el lunes ya empieza Navidad, y TESEO y SEO necesitan sitio en el `2026/21`.
+4. **Reparte TESEO.** Investigación lo pide "lo más rápido posible" y la conectividad a PRE con el Ministerio tarda; mejor que arranque antes de las vacaciones.
+5. **Pídele a Pau o a Álvaro el OK de la vista** después de la reunión con Odontología de esta mañana, y cierra `RDC-109`.
+
+---
+## 💡 Sugerencia de foco anterior (Pilita · 17/12)
 
 > Jueves 17: la mañana ya ha pasado (daily tardío). Hueco de 13:00 a 15:45 y despedida de Qualtrics a las 15:45.
 

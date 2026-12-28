@@ -16,7 +16,7 @@ puntos_total: 2
 puntos_hechos: 0
 ultima_actividad: 2026-05-25
 proxima_reunion: 
-actualizado: 2026-10-30T14:49
+actualizado: 2026-12-18T11:56
 componente: "Seguridad"
 alerta: rojo
 alerta_desde: 2026-10-26
@@ -30,8 +30,8 @@ tags: [proyecto, seguridad, protocolo]
 > ⚠️ *La renovación del certificado era en octubre de 2026 y sigue sin constar.*
 
 <!-- cabina:inicio estado -->
-> 🔴 **Rojo** — 111 días hábiles sin actividad (Jira, actas y correo).
-> *Calculado por `/cabina` el 30/10/2026 14:49.*
+> 🔴 **Rojo** — 143 días hábiles sin actividad (Jira, actas y correo).
+> *Calculado por `/cabina` el 18/12/2026 11:56.*
 <!-- cabina:fin estado -->
 
 ## 📈 Avance
