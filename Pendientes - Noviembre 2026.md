@@ -8,7 +8,7 @@ tags: [panel, pendientes, noviembre]
 > Abierto con Pilita el **11/11** con **lo que seguía vivo** en [[Pendientes - Octubre 2026]], que hizo de panel hasta hoy y queda como
 > **histórico** (allí están las citas, el contexto y el porqué de cada punto; aquí va **una línea por punto** con la fecha de origen).
 > Marca `- [x]` lo que cierres. Relacionado: [[Panel de control]] · [[JSM - Mis tickets]] · último repaso de correo y agenda: [[11-11-2026]].
-> **Última revisión:** 2026-12-23 (daily tardío; Pilar libra hasta el 27) → [[23-12-2026]] · *sigue haciendo de panel en diciembre hasta que abramos `Pendientes - Diciembre 2026`*
+> **Última revisión:** 2026-12-28 **12:10** → [[28-12-2026]] · *sigue haciendo de panel en diciembre hasta que abramos `Pendientes - Diciembre 2026`*
 >
 > ⚠️ **No he cerrado nada al pasarlo.** Lo que tiene fecha ya vencida y huele a resuelto está abajo, en
 > **🗓️ Con fecha pasada — ¿lo cierro?**: dime cuáles y los tacho aquí y en octubre.
@@ -519,7 +519,7 @@ tags: [panel, pendientes, noviembre]
 ## 🆕 Novedades del 18/12 (tarde) al 22/12 (del correo; sin daily el lun 21)
 
 - [ ] ⏱️ **Tempo · planillas del 14-20/12** sin aprobar (Alejandro S., Jesús, Paco, Alejandro Aix y, según el brief, Pablo) → **hoy**, antes del descanso
-- [ ] ✅ **`TICAM-16800`** · Datos IP para el webservice TESEO: aprobación a tu nombre (22/12) → antes de la reunión técnica del **lun 28, 09:00**
+- [x] *(en curso desde el 28/12, 11:04)* ✅ **`TICAM-16800`** · Datos IP para el webservice TESEO: aprobación a tu nombre (22/12) → antes de la reunión técnica del **lun 28, 09:00**
 - [x] 🧾 **DPD · ejercicio de derechos** (baja y oposición a cesión, 21/12): comprobar en nuestras BD y confirmar a la DPD *(contestado por Pilar el 22/12 a las 12:44, con acuse de recibo; del correo)*
 - [ ] 🎓 **Luz · exámenes de incidencias de IR**: el nombre tiene que ir dentro del folio (22/12)
 - [ ] 🔐 **Bitbucket**: Adrián (21/12) pide revisar licencia, grupos y permisos de pipelines → reunión **hoy 13:00**; build minutes al 100 %
@@ -536,12 +536,12 @@ tags: [panel, pendientes, noviembre]
 
 ## 🆕 Novedades del 22/12 (tarde) al 23/12 (del correo)
 
-- [ ] 🔐 **Harbor · CVE crítico de Tomcat en 13 imágenes** (23/12), corregido en 11.0.29, **sin tareas** → decidir: una por persona (6) o una por imagen. Reparto en [[23-12-2026]]. Además, uno alto (expat) en otras 11 y `preclinistock` sin responsable. *Incluye los dos resúmenes del 20/12, ya leídos*
+- [x] *(corregido el 23/12 por Paco, Juanma y Jesús, según el correo de Paco; lo que falta, en las novedades del 28/12)* 🔐 **Harbor · CVE crítico de Tomcat en 13 imágenes** (23/12), corregido en 11.0.29, **sin tareas** → decidir: una por persona (6) o una por imagen. Reparto en [[23-12-2026]]. Además, uno alto (expat) en otras 11 y `preclinistock` sin responsable. *Incluye los dos resúmenes del 20/12, ya leídos*
 - [ ] 🔁 **Sigma · copia de PRE** para la carga limpia de expedientes: pedida el 23/12 estaría el lun 28; no consta. Falta decirles cuántas líneas se cargaron → Jesús
 - [ ] 🌐 **Servidores limitados a la red interna** (Sistemas, 23/12): falta la decisión sobre `inf` (Reconocimientos oficiales dejaría de funcionar desde fuera) · preguntar a Adrián por `login` y `cas`
 - [ ] 🚨 **`TICAM-16881`** sin asignar (22/12): decidir a quién va y resolverlo **antes de encender Apptest**
 - [ ] ⛔ **`TICAM-16885`**: máquinas apagadas el 23/12; espera tu confirmación. Falta el aviso de Paco
-- [ ] 📊 **Qualtrics**: mandar la invitación del **jue 14/01, 11:30** (confirmado por cuatro)
+- [x] *(convocada el 23/12)* 📊 **Qualtrics**: mandar la invitación del **jue 14/01, 11:30** (confirmado por cuatro)
 - [ ] 🎫 **JSM a Nivel 2**: `SUCAM-25759`, `25758`, `25752` y `25713` → Paco · `TICAM-16895` → Juanma
 - [ ] ⏱️ **Tempo**: planilla de Jesús del 21-27/12
 - [ ] 🧾 **RRHH**: Alejandro S. sin marcajes el 22/12
@@ -550,8 +550,33 @@ tags: [panel, pendientes, noviembre]
 - ⚪ 📱 **Symposium / appCRUE**: clave rotada (Adrián, 23/12)
 - ✅ `RDC-109`, `AS-625`, `TICAM-16829`, `TICAM-16667` y `TICAM-16634` finalizadas · ✅ planificación de 1º y 2º reenviada a Implemental (22/12)
 
+## 🆕 Novedades del 23/12 (tarde) al 28/12 (del correo)
+
+- [ ] ⏱️ **Tempo cierra hoy (28/12)**: faltaban 7,25 h de la semana del 19-25/12 · por aprobar las del 21-27/12 de Jesús, Pablo y Alejandro Aix
+- [ ] 🌐 **`inf` y las demás aplicaciones fuera de la nueva infraestructura**: el corte era *"hasta el lunes"* → decidir con Miguel Ángel si sigue. Y preguntar a Adrián por `login` y `cas`
+- [ ] 🪪 **Servidor antiguo de la TUI y SALTO**: Sistemas puede apagarlo hoy → decir qué depende de él
+- [ ] 🔐 **Harbor**: subir a producción `jav-tramita` y `jav-jira` · confirmar con Paco si se corrigió el CVE de expat · ¿de quién son `preclinistock`, `jav-des-eventos` y `jav-reset-doblefactor`?
+- [ ] 🔁 **Sigma**: pasar a Alberto la referencia `313590` (copia de entornos para el 11/01)
+- [ ] 🎯 **Alfresco**: el hito vence el **31/12** → mover o defender antes del mié 30
+- [ ] 🗓️ **Dos proyectos de Sigma** (documentos y notas) arrancan el 01/01 sin ficha ni responsable
+- [ ] 🎫 **JSM**: `TICAM-16217` → Juanma · `TICAM-16392` → Pablo · `TICAM-16897`, sin dueño
+- ⚪ 📱 **Twilio**: 4,66 $ de saldo (27/12); la cuenta no es tuya
+- ⚪ 📉 Servidores de asistencia de Datio apagados (Adrián, 24/12)
+- ✅ Cobro de Atlassian pagado (Luis, 28/12) · ✅ `ED-2235` finalizada
+
 ---
-## 💡 Sugerencia de foco (Pilita · 23/12, para el lunes 28)
+## 💡 Sugerencia de foco (Pilita · 28/12)
+
+> Lunes 28. Te quedan **hoy, mañana y el miércoles** antes de parar hasta el 7 de enero, y casi sin reuniones.
+
+1. **Tempo, lo primero.** Es lo único que caduca hoy, y con las planillas del equipo dentro.
+2. **`inf` y el servidor de la TUI, en una sola conversación con Sistemas.** Los dos se deciden hoy por defecto si nadie dice nada.
+3. **Ve mañana a Responsables.** La tienes rechazada, pero trabajas, y ahí están los que deciden sobre cortes, Apptest y `TICAM-16881`.
+4. **Alfresco antes del miércoles.** El hito vence el 31, contigo fuera.
+5. **Reparte `RDCO-182`…`188`.** Van 37 días hábiles, y esta semana tienes hueco.
+
+---
+## 💡 Sugerencia de foco anterior (Pilita · 23/12, para el lunes 28)
 
 > Miércoles 23: libras. Esto es para la vuelta, el **lunes 28**, que empieza con TESEO a las 09:00.
 
