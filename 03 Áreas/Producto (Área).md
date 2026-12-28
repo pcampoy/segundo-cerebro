@@ -66,6 +66,11 @@ tags: [área, producto]
   visualización del mapa docente de Prado.*
 - ⛔ **`aplicaciones.ucam.edu` y `apptest.ucam.edu` — apagadas hasta siguiente aviso** *(22/12/2026)* → detalle en [[Seguridad (Área)]], *Frentes abiertos*
 - 🐳 **Migración a Kubernetes de lo que queda en `inf.ucam.edu`** *(28/12/2026)* → reparto por persona en [[2026-12-28 - Migración de aplicaciones a Kubernetes - reparto]]
+- 🔑 **Login de Microsoft — lo que queda** *(según Pilar, 28/12/2026)*
+  - [ ] **Encuestas**: pendiente de la conversación con Álvaro Sancho → [[2026-12-28 - Migración de aplicaciones a Kubernetes - reparto]]
+  - [ ] **Cuaderno de doctorado**: `ED-1971`, de Paco, sin empezar. ❓ La tarea pide un formulario contra LDAP, no Microsoft: aclarar cuál de los dos
+  - [ ] **Asistencia**: la nueva de Paco, que se está haciendo en Kubernetes y a la que le queda poco
+  - ❓ *Por confirmar, visto en el código y en Jira:* **Documentación de Secretaría** sigue con CAS (¿se usa todavía?) · **MFA de `inf`** volvió a SAML en octubre (`ED-2047`)
 - **Gestión de permisos** — se accede por <https://gestionpermisos.ucam.edu/> *(apuntado el 22/09/2026)*
 - **Tramita** — la **sede electrónica**. Proyecto de Jira `ET`, lo lleva **Jesús March**.
   📌 **Toda tarea de sede va a `ET` y a Jesús**, y su documentación al espacio `ESE` de
