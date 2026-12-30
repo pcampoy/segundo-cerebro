@@ -32,3 +32,27 @@ Anterior: [[Vigía - Desarrollo 2026-20]].
 - Educación: incidencias de la apertura del 22–24/12 atendidas por Juanma; hay una petición del 22/12 a las 13:15 cuya respuesta no he visto en los mensajes consultados.
 
 **No mirado:** `EQUIPO.md` (la unidad `G:` no está montada), así que no cruzo turnos con tareas. Sin nota de Seguimiento del 21/12. Calendarios de las salas y ficha de Alfresco, sin abrir.
+
+## 2026-12-30 12:20 — miércoles (último día del turno B)
+
+**Situación:** 129 tareas, 12 de ellas genéricas. **54 cerradas de 117, un 46 %**; otras 16 en TESTING. Desde el 23/12 solo hay cierres el 28/12 (7, de Alex). Quedan el 4 y 5/01 (turno A) y el 7, 8 y 11/01. Pilar vuelve el 11, día del cierre.
+
+**🔴 Actúa ya**
+- **Máster de Profesorado: asignación sin lanzar por la caída de PRADO.** No responde desde el 28/12 (la Comunidad paró sus servidores). Educación pide tenerla hecha **antes del 31/12**, cuando entran las otras universidades. Último correo: 29/12 a las 09:01, sin respuesta. Sin tarea en Jira. → Palanca: cerrar hoy con Alex y Dolo quién la lanza si vuelve en festivo, y pedir ampliación a la Comunidad.
+- **`TICAM-16922`: listados de asistencia para un examen del 7/01.** La aplicación antigua no carga y su servidor, `aplicaciones.ucam.edu`, está apagado (`TICAM-16885`). Escalado a Desarrollo hoy a las 08:26, sin asignar. → Palanca: asignarlo hoy y contestar al profesor.
+
+**🟠 Vigila**
+- `jav-app-recos-oficiales` (`1.0.0-dev.7`, imagen de desarrollo): 27 CVE críticos y 72 altos, sin tarea. Conviene no pasarla a producción así.
+- `GESTDOC-28`: vence hoy y sigue sin empezar. No encuentro el TICAM que hay que pedir a Sistemas por los permisos de Alfresco.
+- `CAN-383`: parada por `TICAM-16783`, abierto desde el 18/12, sin asignar y con prioridad Muy Baja. Sube de ruido a ámbar.
+- `RDC-113` (Urgente): sigue igual que el 23/12, por hacer en Jira.
+- `ED-2237`: vence hoy; falta confirmar en Harbor y ArgoCD que los CVE del 23/12 están limpios.
+
+**⚪ Ruido**
+- **Resuelto el rojo del 23/12:** Paco, Juanma y Jesús corrigieron las 19 imágenes ese mismo día, según el correo de Paco (no comprobado en Harbor).
+- `MIG-50`: la copia de Sigma (`313590`) está pedida para el 11/01, así que no se cierra en este sprint. Ya decidido.
+- Jesús: siguen 13 en TESTING; las que he visto no se mueven desde el 23/12, normal por los turnos.
+- `RDCO-182`…`188`: siguen sin dueño. `GES-305` espera al SMS y a PRADO.
+- Entradas desde el 23/12: 3 de Paco creadas el 29/12, 2 de Pablo y varias de Alex creadas el 28/12, la mayoría ya cerradas.
+
+**No mirado:** `EQUIPO.md` (sigue sin montarse `G:`), así que no sé quién está en el turno A. Sin nota de Seguimiento del 21 ni del 28/12. La cabina es del 18/12. Calendarios de las salas, sin abrir. El estado de PRADO lo sé solo por correo.
